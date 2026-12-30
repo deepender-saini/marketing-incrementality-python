@@ -1,0 +1,7 @@
+feature_group,impurity_importance,model
+channel,0.49288641,Decision tree
+segment,0.35806304,Decision tree
+assigned_ad,0.14905055,Decision tree
+channel,0.55149887,Random forest
+segment,0.35127795,Random forest
+assigned_ad,0.09722318,Random forest

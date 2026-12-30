@@ -14,3 +14,5 @@ jobs:
       - run: python -m unittest -v
       - run: python marketing.py --n-per-channel 400 --replicates 100 --output /tmp/marketing-check
       - run: python marketing.py --input examples/experiment_template.csv --replicates 100 --output /tmp/business-check
+      - run: python forecast_tree.py --n-per-channel 1000 --replicates 100 --output /tmp/forecast-check
+      - run: python forecast_tree.py --input examples/experiment_template.csv --replicates 100 --output /tmp/forecast-business-check

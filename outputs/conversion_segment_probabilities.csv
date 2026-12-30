@@ -1,0 +1,13 @@
+channel,segment,predicted_probability_no_ad,predicted_probability_ad,illustrative_prediction_difference_pp,model
+Display,New,0.03266932,0.03602882,0.33595003,Decision tree
+Display,Returning,0.05658874,0.05354289,-0.30458478,Decision tree
+Search,New,0.05016545,0.06994956,1.97841086,Decision tree
+Search,Returning,0.07490285,0.08573740,1.08345414,Decision tree
+Social,New,0.05016545,0.06994956,1.97841086,Decision tree
+Social,Returning,0.07490285,0.08573740,1.08345414,Decision tree
+Display,New,0.03492541,0.03915599,0.42305842,Random forest
+Display,Returning,0.05673364,0.05582445,-0.09091871,Random forest
+Search,New,0.05976784,0.07561531,1.58474723,Random forest
+Search,Returning,0.07810741,0.08717602,0.90686178,Random forest
+Social,New,0.04763121,0.05526425,0.76330437,Random forest
+Social,Returning,0.07313864,0.07751474,0.43760971,Random forest
