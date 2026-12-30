@@ -4,6 +4,23 @@
 
 This independent AI-assisted portfolio case studies a randomized advertising holdout experiment using **60,000 explicitly synthetic customers** across Search, Social and Display. It is an educational simulation, not real campaign performance, financial advice, or an ad-buying recommendation.
 
+## Hypothetical company brief: questions and decisions
+
+Imagine an e-commerce business deciding whether its advertising creates incremental value. This is a simulated case, not a real client engagement.
+
+| Management's question | Python analysis | Business decision |
+|---|---|---|
+| How many sales would occur without advertisements? | Randomized holdout and stratified counterfactual estimation | Credit only incremental orders and revenue to ads. |
+| Is the campaign profitable after costs? | Incremental contribution profit, ROI, bootstrap intervals and margin sensitivity | Test whether returns clear the business's finance-approved margin hurdle. |
+| Which channel should receive additional budget? | Channel-level incremental ROI and 95% intervals | Test controlled scale-ups on Search and Social; retest Display before cutting spend. |
+| Can we apply this to our own business? | Validated local CSV input and sample-size planning | Design a randomized holdout, upload the local CSV, and review aggregate results before making decisions. |
+
+### Visual case study
+
+![Visual business case study](outputs/marketing_case_study.png)
+
+Run `python case_study_graphics.py` after the default synthetic demonstration to regenerate the graphic from its results CSV. This static graphic describes the default synthetic case, not arbitrary custom runs.
+
 ## Results (reproducible, seed 2026)
 
 The experiment assigns 30,000 customers to advertising and 30,000 to a non-ad holdout. Randomization is balanced within channel × new/returning customer segment.
