@@ -1,0 +1,13 @@
+channel,segment,assigned_ad,customers
+Display,New,0,5000
+Display,New,1,5000
+Display,Returning,0,5000
+Display,Returning,1,5000
+Search,New,0,5000
+Search,New,1,5000
+Search,Returning,0,5000
+Search,Returning,1,5000
+Social,New,0,5000
+Social,New,1,5000
+Social,Returning,0,5000
+Social,Returning,1,5000
