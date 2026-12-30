@@ -10,6 +10,17 @@ Marketing teams must measure whether ad spend produces incremental return and wh
 
 This project's main problem is measuring ad ROI and informing a controlled next-budget test. It uses mutually exclusive advertising-channel eligibility groups and a randomized holdout; it **does not** solve multi-touch or unified cross-channel journey attribution. Monthly product and area demand models support the budget decision by showing which SKU, price and market scenario might sell more units. All illustrated outcomes are synthetic and need new business experiments and local-data validation before any deployment or claims of impact.
 
+## Interactive business dashboard
+
+[Open the dashboard file](docs/index.html) — download the raw HTML and open locally in a browser. The single-file dashboard works offline with no external services.
+
+- **Product Demand:** filter region, product and historical period; compare the next-month price, discount and advertising scenarios by predicted, stock-constrained units and contribution.
+- **Advertising ROI:** inspect overall and channel-level holdout results, incremental contribution and bootstrap confidence intervals.
+- **Budget Scenarios:** compare explicitly assumed spend-response scenarios and stress ranges, not guaranteed future returns.
+- **Model Evaluation:** compare the monthly regression test and validation metrics, and held-out conversion classifiers. Review individual source CSVs and their checksums.
+
+All values come from the checked-in synthetic aggregate outputs. The monthly forecasting and randomized holdout data are distinct datasets; product scenarios are observational predictions, not causal advertising claims. Regenerate the page with `python build_dashboard.py` after reproducing the default model outputs. Optional browser tests: install Playwright and Chromium (`npm install --no-save playwright && npx playwright install chromium`), then run `node test_dashboard.cjs`.
+
 ## Hypothetical company brief: questions and decisions
 
 Imagine an e-commerce business deciding whether its advertising creates incremental value. This is a simulated case, not a real client engagement.

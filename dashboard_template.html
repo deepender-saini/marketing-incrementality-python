@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketing Analytics | ROI and Monthly Sales Planning</title>
+<style>
+:root{--bg:#f4f7fa;--card:white;--ink:#132a40;--muted:#5e7084;--edge:#dfe7ef;--navy:#102c43;--teal:#0c8179;--teal-bg:#e5f4f0;--blue:#3164bd;--red:#b3433b;--amber:#ad731a;--shadow:0 4px 18px rgba(16,44,67,.055)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px;line-height:1.55}
+header{background:var(--navy);color:white;padding:28px 0 24px;border-bottom:3px solid #38b1a2}.wrap{width:min(1320px,calc(100% - 48px));margin:auto}.brand{display:flex;gap:12px;align-items:center;color:#b7d9df;font-size:11px;letter-spacing:.10em;text-transform:uppercase;font-weight:750}.brand-icon{width:25px;height:25px;display:grid;place-items:center;border:1px solid #5c8e9e;border-radius:7px;font-size:15px}.badge{display:inline-flex;align-items:center;gap:6px;padding:4px 9px;border-radius:20px;font-size:11px;font-weight:750;letter-spacing:.02em;white-space:nowrap;background:#e8f3f1;color:#096b62}.header-badge{background:#24485b;color:#c7f4e7;border:1px solid #476879;margin-left:auto}.badges{display:flex;gap:6px;flex-wrap:wrap}
+h1{font-size:clamp(26px,3.3vw,40px);line-height:1.12;margin:12px 0 8px;letter-spacing:-.045em;font-weight:740}header p{margin:0;color:#bacbd8;max-width:880px}.header-line{display:flex;align-items:center;flex-wrap:wrap;gap:8px;justify-content:space-between}nav{background:white;border-bottom:1px solid var(--edge);position:sticky;top:0;z-index:5}nav .wrap{display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:thin}nav button{border:0;background:transparent;padding:14px 14px;color:var(--muted);font:inherit;font-weight:650;white-space:nowrap;cursor:pointer;border-bottom:3px solid transparent}nav button[aria-selected=true]{color:var(--teal);border-bottom-color:var(--teal);background:#f2faf7}button,select{font:inherit}button:focus-visible,select:focus-visible{outline:3px solid #5f9bd3;outline-offset:2px}
+main{padding:26px 0 52px}.section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:15px}h2{font-size:24px;letter-spacing:-.035em;margin:0 0 3px;font-weight:710}h3{font-size:16px;letter-spacing:-.012em;margin:0 0 2px}p{margin:0}.sub,.note{color:var(--muted)}.sub{font-size:13px}.note{font-size:12px;line-height:1.55}.scope{display:flex;align-items:end;gap:10px;flex-wrap:wrap}.scope label{font-size:11px;color:var(--muted);display:grid;gap:3px;font-weight:750;letter-spacing:.015em}.scope select{min-width:130px;max-width:240px}.select{padding:8px 28px 8px 11px;background:white;color:var(--ink);border:1px solid #cfdce7;border-radius:8px;min-height:38px;cursor:pointer}.reset{height:38px;padding:8px 14px;border:1px solid #cfdce7;border-radius:8px;background:white;color:var(--teal);font-weight:650;cursor:pointer}.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}.kpi{background:var(--card);border:1px solid var(--edge);border-radius:13px;padding:17px 18px;box-shadow:var(--shadow);min-width:0}.kpi .label{font-weight:650;font-size:12px;color:var(--muted)}.value{font-size:clamp(24px,2.4vw,33px);line-height:1.25;font-weight:750;letter-spacing:-.04em;margin:6px 0 3px;overflow-wrap:anywhere}.value.positive{color:var(--teal)}.value.negative{color:var(--red)}.kpi small{color:var(--muted);display:block;font-size:11px;line-height:1.45}.cards{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px;margin-bottom:16px;align-items:start}.card{background:var(--card);border:1px solid var(--edge);border-radius:13px;padding:19px;box-shadow:var(--shadow);min-width:0}.card-head{margin-bottom:14px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}.card-head .note{max-width:860px}.layout-full{margin:14px 0}.chart{width:100%;display:block;min-height:220px}.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:3px}.key{width:12px;height:8px;border-radius:3px;display:inline-block;margin-right:5px;vertical-align:baseline}.note-box{padding:11px 12px;margin-top:10px;color:#4c6270;background:#f1f7f8;border:1px solid #d8e7ea;border-radius:8px;font-size:12px}.scenario-info{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.scenario-info div{border:1px solid var(--edge);background:#f7fafc;border-radius:8px;padding:10px;min-width:0}.scenario-info b{font-size:19px;display:block;letter-spacing:-.035em}.scenario-info span{font-size:11px;color:var(--muted)}.scenario-info .negative{color:var(--red)}.scope-compact{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:13px 0}.scope-compact label{display:grid;font-size:11px;font-weight:650;color:var(--muted);gap:4px}.scope-compact .select{min-width:0;width:100%}.focus{display:inline-flex;padding:2px 8px;background:var(--teal-bg);border-radius:12px;color:var(--teal);font-weight:750;font-size:11px}.rank-table{overflow:auto;max-height:480px;border-radius:9px;border:1px solid var(--edge)}table{border-collapse:collapse;width:100%;font-size:12px;white-space:nowrap}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid #edf1f4}th{background:#f5f8fb;font-size:11px;color:#4b6073;font-weight:750;position:sticky;top:0;z-index:1}tbody tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#fbfcfd}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}.row-btn{border:0;background:none;color:var(--teal);font-weight:700;text-align:left;cursor:pointer;padding:0;font-size:12px;white-space:nowrap}.row-btn:hover{text-decoration:underline}.row-active td{background:#eaf8f4}.neg{color:var(--red);font-weight:700}.pos{color:var(--teal);font-weight:700}.pill{display:inline-block;font-size:10px;border-radius:10px;padding:2px 7px;background:#e8f4f0;color:#0e786d;font-weight:700}.pill.warn{background:#fff2df;color:#976314}.pill.neutral{background:#eef2f6;color:var(--muted)}.barlist{display:grid;gap:12px;margin:6px 0 14px}.bar-row{display:grid;grid-template-columns:minmax(100px,175px) 1fr 66px;gap:10px;align-items:center}.bar-name{font-size:12px;color:var(--ink);overflow-wrap:anywhere}.bar-track{height:13px;border-radius:4px;background:#eaf0f5;overflow:hidden}.bar-fill{height:100%;border-radius:4px;background:#9caebf;min-width:2px}.bar-fill.sel{background:var(--teal)}.bar-value{text-align:right;font-weight:750;font-size:12px;font-variant-numeric:tabular-nums}.smallcaps{font-size:11px;color:var(--muted);letter-spacing:.05em;text-transform:uppercase;font-weight:700}.small-table table{white-space:normal}.budget-control{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:14px}.budget-btn{border:1px solid var(--edge);border-radius:8px;padding:8px 12px;background:white;color:var(--ink);font-weight:600;cursor:pointer}.budget-btn[aria-pressed=true]{border-color:#0d817a;background:var(--teal-bg);color:#096b62}.highlight{background:var(--teal-bg);font-weight:700}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}.method{display:grid;gap:13px;grid-template-columns:1fr 1fr}.method article{padding:14px 16px;background:white;border:1px solid var(--edge);border-radius:10px}.method h4{margin:0 0 6px;font-size:14px}details{margin-top:20px;background:white;border:1px solid var(--edge);border-radius:11px;padding:14px 16px}summary{cursor:pointer;color:var(--teal);font-weight:700}footer{margin-top:22px;color:var(--muted);font-size:12px}a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}.empty{padding:28px;color:var(--muted);text-align:center;background:#f7fafc;border-radius:8px}.section[hidden]{display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:900px){.wrap{width:calc(100% - 30px)}.kpis{grid-template-columns:repeat(2,1fr)}.cards,.two-col{grid-template-columns:1fr}.section-head{gap:12px}.scope{width:100%}.scope label{flex:1}.scope select{min-width:0;max-width:none;width:100%}.chart{min-height:180px}.header-badge{margin-left:0}}
+@media(max-width:550px){.wrap{width:calc(100% - 22px)}header{padding:20px 0}nav .wrap{width:100%;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:0}nav button{padding:12px 10px;font-size:12px}.kpis{gap:8px}.kpi{padding:12px}.kpi .label{font-size:11px}.value{font-size:24px}.card{padding:13px}.scope label{flex:1 1 42%}.reset{flex:1}.method{grid-template-columns:1fr}.bar-row{grid-template-columns:minmax(100px,130px) 1fr 51px;gap:7px}.scenario-info b{font-size:17px}h2{font-size:21px}h3{font-size:15px}.scope-compact{gap:7px}th,td{padding:9px 10px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="header-line"><div class="brand"><span class="brand-icon">▥</span>Marketing Analytics · Decision Support</div><span class="badge header-badge">Synthetic portfolio data · Offline dashboard</span></div><h1>Advertising ROI &amp; monthly sales planning</h1><p>Measure incremental advertising return, test monthly product and area scenarios, and inspect model performance before taking decisions.</p></div></header>
+<nav aria-label="Dashboard views"><div class="wrap" role="tablist"><button role="tab" aria-selected="true" data-tab="demand" aria-controls="demand">Product demand</button><button role="tab" aria-selected="false" data-tab="roi" aria-controls="roi">Advertising ROI</button><button role="tab" aria-selected="false" data-tab="budget" aria-controls="budget">Budget scenarios</button><button role="tab" aria-selected="false" data-tab="models" aria-controls="models">Model evaluation</button></div></nav>
+<main class="wrap">
+<section id="demand" class="section" role="tabpanel">
+<div class="section-head"><div><h2>Monthly product demand</h2><p class="sub">Compare historical unit sales and candidate plans for Jan 2027 in the synthetic market example.</p></div>
+<div class="scope"><label>Region<select id="region" class="select"><option value="">All regions</option></select></label><label>Product<select id="product" class="select"><option value="">All products</option></select></label><label>History window<select id="window" class="select"><option value="12">12 months</option><option value="24" selected>24 months</option><option value="48">48 months</option><option value="72">72 months</option></select></label><button class="reset" id="reset">Reset filters</button></div></div>
+<div id="demand-kpis" class="kpis" aria-live="polite"></div>
+<div class="cards">
+<article class="card"><div class="card-head"><div><h3>Monthly units sold vs held-out forecast</h3><p class="note" id="history-caption"></p></div><span class="badge">Held-out test · Jul–Dec 2026</span></div>
+<div id="history-chart"></div><div class="legend"><span><i class="key" style="background:#0c8179"></i>Observed synthetic units</span><span><i class="key" style="background:#3164bd"></i>Held-out prediction</span><span id="future-legend" hidden><i class="key" style="background:#be862c"></i>Selected next-month scenario</span></div><p class="note-box" id="trend-note"></p></article>
+<article class="card"><div class="card-head"><div><h3>Next-month scenario</h3><p class="note" id="scenario-scope"></p></div><span class="badge">Jan 2027 · What-if</span></div>
+<div id="scenario-controls" class="scope-compact"><label>Area &amp; product<select id="planPair" class="select"></select></label><label>List price (INR)<select id="planPrice" class="select"></select></label><label>Discount<select id="planDiscount" class="select"></select></label><label>Monthly ad spend<select id="planAds" class="select"></select></label></div>
+<div id="scenario-kpis" class="scenario-info" aria-live="polite"></div><p class="note" id="scenario-note"></p></article></div>
+<article class="card layout-full"><div class="card-head"><div><h3>Top plans for each area and product</h3><p class="note">One in-range candidate per area/SKU, ranked by predicted monthly units. Select a row to inspect the plan. Alternatives are not additive.</p></div><span id="table-scope" class="badge"></span></div>
+<div class="rank-table"><table><thead><tr><th>Area / product</th><th class="num">Forecast units</th><th class="num">Stock</th><th class="num">Price after discount</th><th class="num">Ad spend</th><th class="num">Contribution after ads</th></tr></thead><tbody id="ranking"></tbody></table></div></article>
+</section>
+<section id="roi" class="section" role="tabpanel" hidden>
+<div class="section-head"><div><h2>Advertising incrementality</h2><p class="sub">Randomized synthetic holdout · 60,000 eligible customers · 42% assumed contribution margin.</p></div><div class="scope"><label>Channel detail<select id="channel" class="select"></select></label></div></div>
+<div id="roi-kpis" class="kpis" aria-live="polite"></div>
+<div class="cards"><article class="card"><div class="card-head"><div><h3>Marketing ROI by channel</h3><p class="note">Bootstrapped 95% intervals for marketing ROI, measured against no-ad holdout. Intervals crossing zero are inconclusive.</p></div></div><div id="roi-chart"></div><p class="note-box">Search and Social are candidates for controlled scale-up experiments. Display needs a repeat test; its interval crosses zero.</p></article>
+<article class="card"><div class="card-head"><div><h3>ROAS: attributed vs incremental</h3><p class="note" id="roas-scope"></p></div></div><div id="roas-bars" class="barlist"></div><div id="roi-detail" class="scenario-info"></div><p class="note-box">Attributed ROAS includes purchases that likely would have occurred without ads. Incremental ROAS credits only the estimated extra revenue.</p></article></div>
+<article class="card layout-full"><div class="card-head"><div><h3>Cross-channel comparison</h3><p class="note">Mutually exclusive channel groups, not multi-touch attribution.</p></div></div><div class="rank-table"><table><thead><tr><th>Channel</th><th class="num">Extra orders</th><th class="num">Ad spend</th><th class="num">Extra revenue</th><th class="num">Contribution</th><th class="num">ROI</th><th>Evidence</th></tr></thead><tbody id="roi-table"></tbody></table></div></article>
+</section>
+<section id="budget" class="section" role="tabpanel" hidden>
+<div class="section-head"><div><h2>Advertising budget scenarios</h2><p class="sub">Fixed channel mix, observed experiment as the anchor. Revenue elasticity 0.8 above the observed budget, ±20% response stress; margin 42%.</p></div><span class="badge">Assumption-based · Not a causal forecast</span></div>
+<div id="budget-choices" class="budget-control" aria-label="Choose test budget"></div>
+<div id="budget-kpis" class="kpis" aria-live="polite"></div>
+<div class="cards"><article class="card"><div class="card-head"><div><h3>Contribution after advertising vs budget</h3><p class="note">The shaded band is assumption sensitivity. Dashed bounds propagate only the original experiment's bootstrap uncertainty.</p></div></div><div id="budget-chart"></div><div class="legend"><span><i class="key" style="background:#0c8179"></i>Base scenario</span><span><i class="key" style="background:#b3e0d8"></i>Conservative–optimistic stress</span><span><i class="key" style="background:#77899c"></i>Anchor bootstrap limits</span></div></article><article class="card"><div class="card-head"><div><h3 id="budget-title">Budget scenario detail</h3><p class="note">Each row is a different response assumption, not an additional budget.</p></div></div><div class="rank-table"><table><thead><tr><th>Scenario</th><th class="num">Extra revenue</th><th class="num">Contribution</th><th class="num">ROI</th></tr></thead><tbody id="budget-table"></tbody></table></div><p class="note-box" id="budget-note"></p></article></div>
+</section>
+<section id="models" class="section" role="tabpanel" hidden>
+<div class="section-head"><div><h2>Model evaluation</h2><p class="sub">Forecasting and conversion prediction have distinct targets, features and test datasets.</p></div></div>
+<div class="cards">
+<article class="card"><div class="card-head"><div><h3>Monthly sales forecasting</h3><p class="note">Same chronological rows for every model. Selection uses validation MAE, not test results.</p></div><div class="scope"><label>Split<select id="modelSplit" class="select"><option>Test</option><option>Validation</option></select></label><label>Metric<select id="modelMetric" class="select"><option value="mae_units">MAE units ↓</option><option value="rmse_units">RMSE units ↓</option><option value="wape">WAPE ↓</option><option value="top_product_hit_rate">Top-SKU hit rate ↑</option></select></label></div></div><div id="monthly-bars" class="barlist"></div><p id="model-note" class="note-box"></p></article>
+<article class="card"><div class="card-head"><div><h3>Conversion classification</h3><p class="note">45,000 training / 15,000 held-out synthetic customers. Predicts conversion likelihood, not causal ad lift.</p></div><div class="scope"><label>Metric<select id="convMetric" class="select"><option value="roc_auc">ROC-AUC ↑</option><option value="average_precision">Average precision ↑</option><option value="brier_score">Brier score ↓</option></select></label></div></div><div id="conv-bars" class="barlist"></div><p class="note-box">Class imbalance makes 93.84% accuracy at threshold 0.5 misleading: all three classifiers predict no order at that threshold. The forest's improvement is modest.</p></article></div>
+<article class="card layout-full"><div class="card-head"><div><h3>Monthly forecast results</h3><p class="note">Validation and test explained independently; all costs and model outcomes are illustrative.</p></div></div><div class="rank-table"><table><thead><tr><th>Model</th><th>Split</th><th class="num">MAE</th><th class="num">RMSE</th><th class="num">WAPE</th><th class="num">Top product hit</th><th>Selected?</th></tr></thead><tbody id="model-table"></tbody></table></div></article>
+</section>
+<details id="methods"><summary>Sources, definitions &amp; limitations</summary><div class="method layout-full">
+<article><h4>Demand forecasting</h4><p class="note">The example contains 72 months × six regions × four generic sanitary-pad variants (1,728 rows), all synthetic. The unit-sales forecasts are capped at planned stock. The selected Linear Regression model uses only prior-month sales lags and features known before the target month. Test period July–December 2026 is evaluated one month ahead. Price, stock, promotion and advertising scenarios are associations, not causal effects. Stockouts can conceal unmet demand.</p></article>
+<article><h4>Advertising and budget</h4><p class="note">Randomized assignment (intention-to-treat) is the source of the incremental estimate. Incremental profit = extra revenue × 42% assumed margin − ad spend. ROI = contribution after ads / spend. No real campaign was run. The separate budget curve assumes fixed mix and 0.8 elasticity, and is not a fitted response curve or guarantee.</p></article>
+<article><h4>Scenario economics</h4><p class="note">Demand-plan contribution = expected unit volume × (discounted unit price − unit variable cost) − monthly ad spend; excludes other fixed costs. A high-unit plan may lose money. Alternatives are not additive, and one-variable range checks do not establish joint support.</p></article>
+<article><h4>Validation and limits</h4><p class="note">Monthly model selection occurs using validation MAE before final test. Held-out conversion predictions are not causal uplift scores. Earlier monthly actuals can be used in rolling one-step test forecasts, not future actuals. All findings are illustrative, not actual sales, market share, guaranteed revenue or a budget allocation instruction.</p></article></div>
+<div class="rank-table"><table><thead><tr><th>Source CSV in repository</th><th class="num">Rows</th><th>SHA-256 (prefix)</th></tr></thead><tbody id="sources"></tbody></table></div><p class="note" style="margin-top:10px">Generated from the repository CSV snapshot by build_dashboard.py. No network, external script or live data connection is required.</p></details>
+<footer>Portfolio project · <a href="https://github.com/deepender-saini/marketing-incrementality-python" rel="noopener">Source, reproducible Python code and evidence on GitHub</a></footer>
+</main>
+<script type="application/json" id="data">/*__DASHBOARD_DATA__*/</script>
+<script>
+"use strict";
+const DATA=JSON.parse(document.getElementById('data').textContent);
+const $=x=>document.getElementById(x);
+const num=(n,d=0)=>n==null?'—':Number(n).toLocaleString('en-IN',{minimumFractionDigits:d,maximumFractionDigits:d});
+const money=(n,d=0)=>n==null?'—':(n<0?'−':'')+'₹'+num(Math.abs(n),d);
+const pct=(n,d=1)=>n==null?'—':num(100*n,d)+'%';
+const times=n=>num(n,2)+'×';
+const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const monthLabel=s=>new Date(s+'T00:00:00Z').toLocaleDateString('en',{month:'short',year:'numeric',timeZone:'UTC'});
+const uniq=a=>[...new Set(a)];
+const selectedModel=DATA.monthly_models.find(r=>r.validation_selected).model;
+const candidates=DATA.scenarios.filter(r=>!r.outside_observed_univariate_range);
+const pair=r=>r.region+'||'+r.product;
+const pairName=r=>r.region+' · '+r.product;
+const primarySort=(a,b)=>b.predicted_units_sold-a.predicted_units_sold||b.predicted_contribution_after_ads_inr-a.predicted_contribution_after_ads_inr||pair(a).localeCompare(pair(b));
+const bestRows=rows=>{const result=new Map();[...rows].sort(primarySort).forEach(r=>{if(!result.has(pair(r)))result.set(pair(r),r)});return [...result.values()].sort(primarySort)};
+const has=(a,b)=>a===b||!a;
+const matches=r=>has($('region').value,r.region)&&has($('product').value,r.product);
+const sum=(rows,key)=>rows.reduce((s,r)=>s+r[key],0);
+function fillSelect(el,values,format=v=>v,preferred){el.innerHTML=values.map(v=>'<option value="'+escape(v)+'">'+escape(format(v))+'</option>').join('');if(preferred!=null&&values.map(String).includes(String(preferred)))el.value=String(preferred)}
+function kpi(label,value,detail,tone=''){return '<div class="kpi"><div class="label">'+escape(label)+'</div><div class="value '+tone+'">'+escape(value)+'</div><small>'+escape(detail)+'</small></div>'}
+function signed(v){return v<0?'negative':'positive'}
+function signClass(v){return v<0?'neg':'pos'}
+function pill(text,style=''){return '<span class="pill '+style+'">'+escape(text)+'</span>'}
+function empty(msg){return '<div class="empty">'+escape(msg)+'</div>'}
+function fmtY(v){return Math.abs(v)>=1e5?num(v/1e5,1)+'L':Math.abs(v)>=1000?num(v/1000,1)+'k':num(v,0)}
+function roundScale(v){if(v<=0)return 1;const p=10**Math.floor(Math.log10(v));return Math.ceil(v/p*2)/2*p}
+function svgLine(series,{format=fmtY,forceZero=true,highlight=null,intervals=null}={}){
+ const compact=window.innerWidth<=550;const W=compact?420:820,H=compact?265:300,L=compact?48:65,R=compact?12:17,T=16,B=40,width=W-L-R,height=H-T-B;
+ const all=series.flatMap(s=>s.points.map(p=>p.y)).filter(v=>v!=null&&Number.isFinite(v));
+ if(intervals)intervals.forEach(s=>s.points.forEach(p=>{all.push(p.low,p.high)}));
+ if(!all.length)return empty('No data for this selection.');
+ const keys=uniq(series.flatMap(s=>s.points.map(p=>p.x))).sort((a,b)=>typeof a==='number'?a-b:String(a).localeCompare(String(b)));
+ let lo=Math.min(...all), hi=Math.max(...all);if(forceZero){lo=Math.min(0,lo);hi=Math.max(0,hi)};hi=roundScale(hi*1.06||1);lo=lo<0?-roundScale(-lo*1.06):0;
+ if(hi===lo)hi=lo+1;
+ const X=x=>L+(keys.length===1?.5:keys.indexOf(x)/(keys.length-1))*width;
+ const Y=y=>T+(hi-y)/(hi-lo)*height;
+ let body='';
+ for(let i=0;i<=5;i++){const y=lo+(hi-lo)*i/5;body+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(y)+'" y2="'+Y(y)+'" stroke="#e6edf2"/><text x="'+(L-9)+'" y="'+(Y(y)+4)+'" text-anchor="end" font-size="12" fill="#62788b">'+escape(format(y))+'</text>'}
+ if(lo<0&&hi>0)body+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(0)+'" y2="'+Y(0)+'" stroke="#97a9bb" stroke-width="1.3"/>';
+ if(intervals)intervals.forEach(s=>{const pts=s.points;const p=[...pts.map(a=>X(a.x)+','+Y(a.high)),...pts.slice().reverse().map(a=>X(a.x)+','+Y(a.low))].join(' ');body+='<polygon points="'+p+'" fill="'+s.color+'" opacity=".64"/>'});
+ if(highlight!=null&&keys.includes(highlight))body+='<line x1="'+X(highlight)+'" x2="'+X(highlight)+'" y1="'+T+'" y2="'+(H-B)+'" stroke="#be862c" stroke-width="1.5" stroke-dasharray="4 4"/>';
+ for(const s of series){const points=s.points.filter(p=>p.y!=null);let paths=[],part=[];for(const p of s.points){if(p.y==null){if(part.length)paths.push(part);part=[]}else{part.push(p)}}if(part.length)paths.push(part);
+ for(const q of paths){if(q.length>1)body+='<polyline points="'+q.map(p=>X(p.x)+','+Y(p.y)).join(' ')+'" fill="none" stroke="'+s.color+'" stroke-width="'+(s.dash?2:3)+'" stroke-linecap="round" stroke-linejoin="round" '+(s.dash?'stroke-dasharray="7 5"':'')+'/>'}
+ for(const p of points){const r=s.markers?4:2.5;body+='<circle cx="'+X(p.x)+'" cy="'+Y(p.y)+'" r="'+r+'" fill="'+s.color+'"><title>'+escape(s.name+': '+(p.label||p.x)+' — '+format(p.y))+'</title></circle>'}}
+ const stride=Math.max(1,Math.ceil(keys.length/(compact?4:7)));keys.forEach((k,i)=>{if(i%stride===0||i===keys.length-1)body+='<text x="'+X(k)+'" y="'+(H-13)+'" text-anchor="'+(i===0?'start':i===keys.length-1?'end':'middle')+'" font-size="11.5" fill="#62788b">'+escape(typeof k==='number'?money(k):monthLabel(k))+'</text>'});
+ return '<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Line chart. Read chart titles and tables for exact values.">'+body+'</svg>';
+}
+function bars(rows,metric,format,selected){if(!rows.length)return empty('No matching data.');const max=Math.max(.0000001,...rows.map(r=>r[metric]));return rows.map(r=>'<div class="bar-row"><div class="bar-name">'+escape(r.name)+(r.name===selected?' <span class="focus">Selected</span>':'')+'</div><div class="bar-track"><div class="bar-fill '+(r.name===selected?'sel':'')+'" style="width:'+Math.max(0,Math.min(100,100*r[metric]/max))+'%"></div></div><div class="bar-value">'+escape(format(r[metric]))+'</div></div>').join('')}
+let scopeRows=[],chosen=null;
+function initDemand(){
+ fillSelect($('region'),['',...uniq(DATA.history.map(r=>r.region)).sort()],v=>v||'All regions','');
+ fillSelect($('product'),['',...uniq(DATA.history.map(r=>r.product)).sort()],v=>v||'All products','');
+ ['region','product','window'].forEach(id=>$(id).addEventListener('change',()=>refreshDemand(id!=='window')));
+ $('reset').addEventListener('click',()=>{$('region').value='';$('product').value='';$('window').value='24';refreshDemand(true)});
+ $('planPair').addEventListener('change',()=>choosePair($('planPair').value));
+ $('planPrice').addEventListener('change',()=>updateScenarioSelectors('price'));
+ $('planDiscount').addEventListener('change',()=>updateScenarioSelectors('discount'));
+ $('planAds').addEventListener('change',()=>updateScenarioSelectors('ads'));
+ refreshDemand(true);
+}
+function refreshDemand(resetPlan){
+ scopeRows=candidates.filter(matches);const ranked=bestRows(scopeRows);
+ if(resetPlan||!chosen||!scopeRows.some(r=>pair(r)===pair(chosen)))chosen=ranked[0]||null;
+ fillSelect($('planPair'),ranked.map(pair),v=>v.replace('||',' · '),chosen?pair(chosen):'');
+ if(chosen)updateScenarioSelectors('initial');else renderDemandViews();
+ $('table-scope').textContent=ranked.length+' area-product combinations';
+ $('ranking').innerHTML=ranked.length?ranked.map(r=>'<tr class="'+(chosen&&pair(r)===pair(chosen)?'row-active':'')+'"><td><button class="row-btn" data-pair="'+escape(pair(r))+'">'+escape(pairName(r))+'</button></td><td class="num"><b>'+num(r.predicted_units_sold)+'</b></td><td class="num">'+num(r.planned_stock_units)+'</td><td class="num">'+money(r.effective_price_inr,2)+'</td><td class="num">'+money(r.ad_spend_inr)+'</td><td class="num '+signClass(r.predicted_contribution_after_ads_inr)+'">'+money(r.predicted_contribution_after_ads_inr)+'</td></tr>').join(''):'<tr><td colspan="6">No eligible scenarios.</td></tr>';
+ $('ranking').querySelectorAll('[data-pair]').forEach(b=>b.addEventListener('click',()=>choosePair(b.dataset.pair)));
+}
+function choosePair(key){chosen=bestRows(scopeRows.filter(r=>pair(r)===key))[0]||null;if(chosen){$('planPair').value=key;updateScenarioSelectors('initial')}else renderDemandViews();$('ranking').querySelectorAll('tr').forEach(r=>r.classList.toggle('row-active',r.querySelector('[data-pair]')?.dataset.pair===key))}
+function updateScenarioSelectors(changed){
+ if(!chosen){renderDemandViews();return}
+ const by=scopeRows.filter(r=>pair(r)===$('planPair').value);
+ const price=changed==='initial'?chosen.list_price_inr:Number($('planPrice').value);
+ const discount=changed==='initial'?chosen.discount_pct:Number($('planDiscount').value);
+ const ad=changed==='initial'?chosen.ad_spend_inr:Number($('planAds').value);
+ fillSelect($('planPrice'),uniq(by.map(r=>r.list_price_inr)).sort((a,b)=>a-b),v=>money(v,2),price);
+ const pRows=by.filter(r=>r.list_price_inr===Number($('planPrice').value));
+ fillSelect($('planDiscount'),uniq(pRows.map(r=>r.discount_pct)).sort((a,b)=>a-b),v=>pct(v,0),discount);
+ const dRows=pRows.filter(r=>r.discount_pct===Number($('planDiscount').value));
+ fillSelect($('planAds'),uniq(dRows.map(r=>r.ad_spend_inr)).sort((a,b)=>a-b),v=>money(v),ad);
+ chosen=dRows.find(r=>r.ad_spend_inr===Number($('planAds').value))||dRows[0]||null;
+ renderDemandViews();
+}
+function renderDemandViews(){
+ const actual=DATA.history.filter(matches),dates=uniq(actual.map(r=>r.month)).sort(),last=dates.at(-1);
+ const monthRows=actual.filter(r=>r.month===last),scope=($('region').value||'All regions')+' · '+($('product').value||'All products');
+ const totalLast=sum(monthRows,'units_sold'),pred=chosen?.predicted_units_sold;
+ const util=chosen?.stock_capacity_utilization;
+ $('demand-kpis').innerHTML=kpi('Latest monthly units',num(totalLast),monthLabel(last)+' · filtered history')
+   +kpi('Selected forecast units',num(pred),chosen?pairName(chosen)+' · Jan 2027':'No selected plan','positive')
+   +kpi('Planned stock',num(chosen?.planned_stock_units),chosen?'Selected plan · '+pct(util)+' expected usage':'No selected plan')
+   +kpi('Contribution after ads',money(chosen?.predicted_contribution_after_ads_inr),'Selected plan · secondary KPI',signed(chosen?.predicted_contribution_after_ads_inr||0));
+ if(!chosen){
+   $('scenario-scope').textContent='No in-range scenario';$('scenario-kpis').innerHTML=empty('No scenario is available.');$('scenario-note').textContent='';
+ }else{
+ $('scenario-scope').textContent=pairName(chosen)+' · '+selectedModel;
+ $('scenario-kpis').innerHTML='<div><span>Expected unit sales</span><b>'+num(chosen.predicted_units_sold)+'</b></div><div><span>Available units</span><b>'+num(chosen.planned_stock_units)+'</b></div><div><span>Predicted revenue</span><b>'+money(chosen.predicted_revenue_inr)+'</b></div><div><span>After-ad contribution</span><b class="'+signed(chosen.predicted_contribution_after_ads_inr)+'">'+money(chosen.predicted_contribution_after_ads_inr)+'</b></div>';
+ $('scenario-note').textContent='Effective price '+money(chosen.effective_price_inr,2)+' · competitor '+money(chosen.competitor_price_inr,2)+' · stock use '+pct(chosen.stock_capacity_utilization)+'. '+(util>=.999?'Forecast reaches the stock cap. ':'')+(chosen.predicted_contribution_after_ads_inr<0?'High volume may lose money. ':'')+'These are conditional synthetic projections; alternative plans are not additive.';
+ }
+ $('history-caption').textContent=scope+' · '+dates.length+' months available';
+ const range=dates.slice(-Number($('window').value));
+ const historical=range.map(x=>({x,y:sum(actual.filter(r=>r.month===x),'units_sold'),label:monthLabel(x)}));
+ const held=DATA.predictions.filter(r=>matches(r)&&r.model===selectedModel&&range.includes(r.month));
+ const forecast=range.map(x=>({x,y:held.some(r=>r.month===x)?sum(held.filter(r=>r.month===x),'predicted_units_sold'):null,label:monthLabel(x)}));
+ let series=[{name:'Observed synthetic units',color:'#0c8179',points:historical},{name:'Held-out prediction',color:'#3164bd',points:forecast,markers:true}];
+ const single=!!$('region').value&&!!$('product').value&&chosen;
+ $('future-legend').hidden=!single;
+ if(single){series.push({name:'Selected scenario',color:'#be862c',points:[{x:chosen.month,y:chosen.predicted_units_sold,label:monthLabel(chosen.month)}],markers:true});$('trend-note').textContent='Next-month marker reflects the selected price, discount and advertising scenario; it is not observed sales.'}
+ else $('trend-note').textContent='Historical and held-out lines sum the filtered area-product panel. The next-month scenario is a separate single area/SKU plan; no alternatives are summed.';
+ $('history-chart').innerHTML=svgLine(series,{highlight:single?chosen.month:null});
+}
+function initROI(){
+ fillSelect($('channel'),DATA.ads.map(r=>r.channel),v=>v==='Overall'?'All channels':v,'Overall');
+ $('channel').addEventListener('change',renderROI);renderROI();
+}
+function intervalChart(rows){
+ const compact=window.innerWidth<=550;const W=compact?420:620,H=232,L=compact?73:91,R=compact?24:34,T=30,B=40,lo=Math.min(...rows.map(r=>r.marketing_roi_ci_low),0),hi=Math.max(...rows.map(r=>r.marketing_roi_ci_high),0);
+ const a=Math.floor(lo),b=Math.ceil(hi),X=v=>L+(v-a)/(b-a)*(W-L-R);
+ let s='';for(let k=a;k<=b;k++){s+='<line x1="'+X(k)+'" x2="'+X(k)+'" y1="'+T+'" y2="'+(H-B)+'" stroke="'+(k===0?'#7e91a1':'#e5edf2')+'" stroke-width="'+(k===0?1.5:1)+'"/><text x="'+X(k)+'" y="'+(H-18)+'" font-size="11.5" text-anchor="middle" fill="#63788b">'+pct(k,0)+'</text>'}
+ rows.forEach((r,i)=>{const y=T+28+i*55,color=r.profit_evidence==='positive'?'#0c8179':'#bd872f';s+='<text x="'+(L-9)+'" y="'+(y+4)+'" text-anchor="end" font-size="13" font-weight="650" fill="#132a40">'+escape(r.channel)+'</text><line x1="'+X(r.marketing_roi_ci_low)+'" x2="'+X(r.marketing_roi_ci_high)+'" y1="'+y+'" y2="'+y+'" stroke="'+color+'" stroke-width="5" stroke-linecap="round"/><circle cx="'+X(r.marketing_roi)+'" cy="'+y+'" r="6.5" fill="'+color+'" stroke="white" stroke-width="1.5"><title>'+escape(r.channel+' ROI '+pct(r.marketing_roi,2)+'; interval '+pct(r.marketing_roi_ci_low,1)+' to '+pct(r.marketing_roi_ci_high,1))+'</title></circle><text x="'+X(r.marketing_roi)+'" y="'+(y-12)+'" font-size="12" font-weight="750" text-anchor="middle" fill="'+color+'">'+pct(r.marketing_roi,1)+'</text>'});
+ return '<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Channel marketing ROI and 95% bootstrap intervals">'+s+'</svg>';
+}
+function renderROI(){
+ const r=DATA.ads.find(x=>x.channel===$('channel').value)||DATA.ads[0],ch=DATA.ads.filter(x=>x.channel!=='Overall').sort((a,b)=>b.marketing_roi-a.marketing_roi);
+ $('roi-kpis').innerHTML=kpi('Advertising spend',money(r.ad_spend_inr),r.channel+' experimental group')
+ +kpi('Incremental revenue',money(r.incremental_revenue_inr),num(r.incremental_orders)+' additional orders')
+ +kpi('Contribution after ads',money(r.incremental_profit_inr),'42% contribution margin assumed',signed(r.incremental_profit_inr))
+ +kpi('Marketing ROI',pct(r.marketing_roi,2),'95% CI '+pct(r.marketing_roi_ci_low)+' to '+pct(r.marketing_roi_ci_high),signed(r.marketing_roi));
+ $('roi-chart').innerHTML=intervalChart(ch);
+ $('roas-scope').textContent=r.channel+' · revenue divided by observed ad spend';
+ $('roas-bars').innerHTML=bars([{name:'Attributed',v:r.attributed_roas},{name:'Incremental',v:r.incremental_roas}],'v',times,'Incremental');
+ $('roi-detail').innerHTML='<div><span>Ad-group conversion</span><b>'+pct(r.treatment_cvr,2)+'</b></div><div><span>Counterfactual rate</span><b>'+pct(r.counterfactual_cvr,2)+'</b></div><div><span>Extra conversion lift</span><b>'+num(r.lift_pp,2)+' pp</b></div><div><span>Eligible customers</span><b>'+num(r.treatment_n+r.control_n)+'</b></div>';
+ $('roi-table').innerHTML=ch.map(x=>'<tr class="'+(x.channel===r.channel?'row-active':'')+'"><td><b>'+escape(x.channel)+'</b></td><td class="num">'+num(x.incremental_orders)+'</td><td class="num">'+money(x.ad_spend_inr)+'</td><td class="num">'+money(x.incremental_revenue_inr)+'</td><td class="num '+signClass(x.incremental_profit_inr)+'">'+money(x.incremental_profit_inr)+'</td><td class="num">'+pct(x.marketing_roi,2)+'</td><td>'+pill(x.profit_evidence,x.profit_evidence==='inconclusive'?'warn':'')+'</td></tr>').join('');
+}
+let selectedBudget=185000;
+function initBudget(){
+ const budgets=uniq(DATA.budgets.map(r=>r.budget_inr)).sort((a,b)=>a-b);
+ selectedBudget=budgets.find(b=>DATA.budgets.find(r=>r.budget_inr===b).budget_multiple===1)||budgets[0];
+ $('budget-choices').innerHTML=budgets.map(b=>'<button class="budget-btn" data-budget="'+b+'" aria-pressed="'+(b===selectedBudget)+'">'+money(b)+'</button>').join('');
+ $('budget-choices').querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>{selectedBudget=Number(btn.dataset.budget);$('budget-choices').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',Number(x.dataset.budget)===selectedBudget));renderBudget()}));renderBudget();
+}
+function renderBudget(){
+ const all=DATA.budgets,rows=all.filter(r=>r.budget_inr===selectedBudget),base=rows.find(r=>r.scenario==='Base'),low=rows.find(r=>r.scenario==='Conservative'),high=rows.find(r=>r.scenario==='Optimistic');
+ if(!base)return;
+ $('budget-kpis').innerHTML=kpi('Selected ad budget',money(selectedBudget),num(base.budget_multiple,2)+'× observed spend')
+ +kpi('Base extra revenue',money(base.incremental_revenue_inr),'Assumed fixed channel mix')
+ +kpi('Base contribution after ads',money(base.incremental_profit_inr),'Stress '+money(low.incremental_profit_inr)+' – '+money(high.incremental_profit_inr),signed(base.incremental_profit_inr))
+ +kpi('Base marketing ROI',pct(base.marketing_roi,2),'Conditional modeled return',signed(base.marketing_roi));
+ $('budget-title').textContent=money(selectedBudget)+' plan';
+ $('budget-table').innerHTML=rows.map(r=>'<tr class="'+(r.scenario==='Base'?'row-active':'')+'"><td>'+escape(r.scenario)+'</td><td class="num">'+money(r.incremental_revenue_inr)+'</td><td class="num '+signClass(r.incremental_profit_inr)+'">'+money(r.incremental_profit_inr)+'</td><td class="num">'+pct(r.marketing_roi,2)+'</td></tr>').join('');
+ $('budget-note').textContent=(base.extrapolated_beyond_observed_spend?'Beyond observed spend: diminishing returns are an assumption, not a fitted response curve. ':'At or below observed spend: the response is assumed proportional. ')+'A new randomized budget-level experiment is needed before scaling.';
+ let budgets=uniq(all.map(r=>r.budget_inr)).sort((a,b)=>a-b),get=(b,s)=>all.find(r=>r.budget_inr===b&&r.scenario===s),bs=budgets.map(x=>get(x,'Base'));
+ const points=(k)=>bs.map(r=>({x:r.budget_inr,y:r[k]}));
+ const series=[{name:'Base contribution',color:'#0c8179',points:points('incremental_profit_inr'),markers:true},{name:'Anchor bootstrap lower',color:'#77899c',points:points('base_anchor_profit_low_inr'),dash:true},{name:'Anchor bootstrap upper',color:'#77899c',points:points('base_anchor_profit_high_inr'),dash:true}];
+ const ints=[{color:'#b3e0d8',points:budgets.map(x=>({x,low:get(x,'Conservative').incremental_profit_inr,high:get(x,'Optimistic').incremental_profit_inr}))}];
+ $('budget-chart').innerHTML=svgLine(series,{format:fmtY,highlight:selectedBudget,intervals:ints});
+}
+function initModels(){['modelMetric','modelSplit','convMetric'].forEach(id=>$(id).addEventListener('change',renderModels));renderModels()}
+function renderModels(){
+ const metric=$('modelMetric').value,split=$('modelSplit').value,high=metric==='top_product_hit_rate',isPct=metric==='wape'||high;
+ const rows=DATA.monthly_models.filter(r=>r.split===split).sort((a,b)=>high?b[metric]-a[metric]:a[metric]-b[metric]);
+ $('monthly-bars').innerHTML=bars(rows.map(r=>({...r,name:r.model})),metric,v=>isPct?pct(v,2):num(v,2),selectedModel);
+ const testSelected=DATA.monthly_models.find(r=>r.model===selectedModel&&r.split==='Test');
+ $('model-note').textContent=selectedModel+' was selected on validation MAE. Held-out MAE '+num(testSelected.mae_units,2)+' units; WAPE '+pct(testSelected.wape,2)+'. CatBoost had a slightly lower test MAE, but the selected model was not changed after testing.';
+ const cm=$('convMetric').value,cr=[...DATA.conversion_models].sort((a,b)=>cm==='brier_score'?a[cm]-b[cm]:b[cm]-a[cm]);
+ $('conv-bars').innerHTML=bars(cr.map(r=>({...r,name:r.model})),cm,v=>num(v,cm==='brier_score'?5:3),null);
+ $('model-table').innerHTML=DATA.monthly_models.map(r=>'<tr class="'+(r.validation_selected?'row-active':'')+'"><td>'+escape(r.model)+'</td><td>'+escape(r.split)+'</td><td class="num">'+num(r.mae_units,2)+'</td><td class="num">'+num(r.rmse_units,2)+'</td><td class="num">'+pct(r.wape,2)+'</td><td class="num">'+pct(r.top_product_hit_rate,2)+'</td><td>'+ (r.validation_selected?pill('Validation selected'):'—')+'</td></tr>').join('');
+}
+document.querySelectorAll('[data-tab]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',String(x===btn)));document.querySelectorAll('.section').forEach(s=>s.hidden=s.id!==btn.dataset.tab)}));
+$('sources').innerHTML=DATA.sources.map(s=>'<tr><td>'+escape(s.file)+'</td><td class="num">'+num(s.rows)+'</td><td><code>'+escape(s.sha256.slice(0,16))+'…</code></td></tr>').join('');
+initDemand();initROI();initBudget();initModels();
+</script></body></html>
