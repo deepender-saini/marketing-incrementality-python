@@ -1,0 +1,865 @@
+month,region,product,units_sold,planned_stock_units,predicted_units_sold,model
+2026-07-01,Dwarka,Overnight 10-pack,475,475,475.000000,Seasonal naive
+2026-07-01,Dwarka,Regular 8-pack,853,1024,711.000000,Seasonal naive
+2026-07-01,Dwarka,Value 20-pack,338,468,468.000000,Seasonal naive
+2026-07-01,Dwarka,XL 12-pack,551,602,529.000000,Seasonal naive
+2026-07-01,Faridabad,Overnight 10-pack,327,411,411.000000,Seasonal naive
+2026-07-01,Faridabad,Regular 8-pack,648,648,648.000000,Seasonal naive
+2026-07-01,Faridabad,Value 20-pack,410,418,336.000000,Seasonal naive
+2026-07-01,Faridabad,XL 12-pack,500,732,511.000000,Seasonal naive
+2026-07-01,Ghaziabad,Overnight 10-pack,376,376,368.000000,Seasonal naive
+2026-07-01,Ghaziabad,Regular 8-pack,634,938,732.000000,Seasonal naive
+2026-07-01,Ghaziabad,Value 20-pack,381,514,347.000000,Seasonal naive
+2026-07-01,Ghaziabad,XL 12-pack,501,501,501.000000,Seasonal naive
+2026-07-01,Gurugram,Overnight 10-pack,545,690,475.000000,Seasonal naive
+2026-07-01,Gurugram,Regular 8-pack,877,930,913.000000,Seasonal naive
+2026-07-01,Gurugram,Value 20-pack,457,502,483.000000,Seasonal naive
+2026-07-01,Gurugram,XL 12-pack,661,661,661.000000,Seasonal naive
+2026-07-01,Noida,Overnight 10-pack,507,605,540.000000,Seasonal naive
+2026-07-01,Noida,Regular 8-pack,954,962,793.000000,Seasonal naive
+2026-07-01,Noida,Value 20-pack,450,535,501.000000,Seasonal naive
+2026-07-01,Noida,XL 12-pack,708,760,610.000000,Seasonal naive
+2026-07-01,Rohini,Overnight 10-pack,528,622,552.000000,Seasonal naive
+2026-07-01,Rohini,Regular 8-pack,773,1003,835.000000,Seasonal naive
+2026-07-01,Rohini,Value 20-pack,439,574,361.000000,Seasonal naive
+2026-07-01,Rohini,XL 12-pack,721,856,685.000000,Seasonal naive
+2026-08-01,Dwarka,Overnight 10-pack,451,572,477.000000,Seasonal naive
+2026-08-01,Dwarka,Regular 8-pack,813,843,690.000000,Seasonal naive
+2026-08-01,Dwarka,Value 20-pack,368,522,411.000000,Seasonal naive
+2026-08-01,Dwarka,XL 12-pack,534,534,534.000000,Seasonal naive
+2026-08-01,Faridabad,Overnight 10-pack,382,382,382.000000,Seasonal naive
+2026-08-01,Faridabad,Regular 8-pack,638,785,638.000000,Seasonal naive
+2026-08-01,Faridabad,Value 20-pack,377,457,296.000000,Seasonal naive
+2026-08-01,Faridabad,XL 12-pack,442,612,508.000000,Seasonal naive
+2026-08-01,Ghaziabad,Overnight 10-pack,392,458,355.000000,Seasonal naive
+2026-08-01,Ghaziabad,Regular 8-pack,724,724,724.000000,Seasonal naive
+2026-08-01,Ghaziabad,Value 20-pack,350,350,350.000000,Seasonal naive
+2026-08-01,Ghaziabad,XL 12-pack,512,714,540.000000,Seasonal naive
+2026-08-01,Gurugram,Overnight 10-pack,579,700,420.000000,Seasonal naive
+2026-08-01,Gurugram,Regular 8-pack,935,951,896.000000,Seasonal naive
+2026-08-01,Gurugram,Value 20-pack,486,629,444.000000,Seasonal naive
+2026-08-01,Gurugram,XL 12-pack,784,859,732.000000,Seasonal naive
+2026-08-01,Noida,Overnight 10-pack,473,474,474.000000,Seasonal naive
+2026-08-01,Noida,Regular 8-pack,719,719,719.000000,Seasonal naive
+2026-08-01,Noida,Value 20-pack,482,602,436.000000,Seasonal naive
+2026-08-01,Noida,XL 12-pack,674,766,694.000000,Seasonal naive
+2026-08-01,Rohini,Overnight 10-pack,527,527,527.000000,Seasonal naive
+2026-08-01,Rohini,Regular 8-pack,730,997,826.000000,Seasonal naive
+2026-08-01,Rohini,Value 20-pack,442,442,425.000000,Seasonal naive
+2026-08-01,Rohini,XL 12-pack,575,575,567.000000,Seasonal naive
+2026-09-01,Dwarka,Overnight 10-pack,442,643,438.000000,Seasonal naive
+2026-09-01,Dwarka,Regular 8-pack,746,984,616.000000,Seasonal naive
+2026-09-01,Dwarka,Value 20-pack,344,517,379.000000,Seasonal naive
+2026-09-01,Dwarka,XL 12-pack,558,558,526.000000,Seasonal naive
+2026-09-01,Faridabad,Overnight 10-pack,331,477,423.000000,Seasonal naive
+2026-09-01,Faridabad,Regular 8-pack,658,861,659.000000,Seasonal naive
+2026-09-01,Faridabad,Value 20-pack,420,462,379.000000,Seasonal naive
+2026-09-01,Faridabad,XL 12-pack,511,539,518.000000,Seasonal naive
+2026-09-01,Ghaziabad,Overnight 10-pack,377,488,408.000000,Seasonal naive
+2026-09-01,Ghaziabad,Regular 8-pack,636,636,636.000000,Seasonal naive
+2026-09-01,Ghaziabad,Value 20-pack,331,529,347.000000,Seasonal naive
+2026-09-01,Ghaziabad,XL 12-pack,428,428,428.000000,Seasonal naive
+2026-09-01,Gurugram,Overnight 10-pack,507,507,451.000000,Seasonal naive
+2026-09-01,Gurugram,Regular 8-pack,911,970,743.000000,Seasonal naive
+2026-09-01,Gurugram,Value 20-pack,481,481,401.000000,Seasonal naive
+2026-09-01,Gurugram,XL 12-pack,572,572,572.000000,Seasonal naive
+2026-09-01,Noida,Overnight 10-pack,487,699,485.000000,Seasonal naive
+2026-09-01,Noida,Regular 8-pack,823,823,797.000000,Seasonal naive
+2026-09-01,Noida,Value 20-pack,465,601,495.000000,Seasonal naive
+2026-09-01,Noida,XL 12-pack,681,731,582.000000,Seasonal naive
+2026-09-01,Rohini,Overnight 10-pack,498,498,471.000000,Seasonal naive
+2026-09-01,Rohini,Regular 8-pack,762,967,796.000000,Seasonal naive
+2026-09-01,Rohini,Value 20-pack,472,472,411.000000,Seasonal naive
+2026-09-01,Rohini,XL 12-pack,682,925,630.000000,Seasonal naive
+2026-10-01,Dwarka,Overnight 10-pack,470,673,488.000000,Seasonal naive
+2026-10-01,Dwarka,Regular 8-pack,736,775,563.000000,Seasonal naive
+2026-10-01,Dwarka,Value 20-pack,383,451,375.000000,Seasonal naive
+2026-10-01,Dwarka,XL 12-pack,561,561,435.000000,Seasonal naive
+2026-10-01,Faridabad,Overnight 10-pack,374,522,393.000000,Seasonal naive
+2026-10-01,Faridabad,Regular 8-pack,632,713,585.000000,Seasonal naive
+2026-10-01,Faridabad,Value 20-pack,396,480,319.000000,Seasonal naive
+2026-10-01,Faridabad,XL 12-pack,417,749,481.000000,Seasonal naive
+2026-10-01,Ghaziabad,Overnight 10-pack,367,390,347.000000,Seasonal naive
+2026-10-01,Ghaziabad,Regular 8-pack,573,817,669.000000,Seasonal naive
+2026-10-01,Ghaziabad,Value 20-pack,357,432,332.000000,Seasonal naive
+2026-10-01,Ghaziabad,XL 12-pack,506,532,444.000000,Seasonal naive
+2026-10-01,Gurugram,Overnight 10-pack,511,511,421.000000,Seasonal naive
+2026-10-01,Gurugram,Regular 8-pack,762,762,762.000000,Seasonal naive
+2026-10-01,Gurugram,Value 20-pack,482,633,425.000000,Seasonal naive
+2026-10-01,Gurugram,XL 12-pack,537,537,537.000000,Seasonal naive
+2026-10-01,Noida,Overnight 10-pack,494,663,515.000000,Seasonal naive
+2026-10-01,Noida,Regular 8-pack,869,1019,792.000000,Seasonal naive
+2026-10-01,Noida,Value 20-pack,405,537,489.000000,Seasonal naive
+2026-10-01,Noida,XL 12-pack,546,546,546.000000,Seasonal naive
+2026-10-01,Rohini,Overnight 10-pack,530,530,498.000000,Seasonal naive
+2026-10-01,Rohini,Regular 8-pack,717,766,754.000000,Seasonal naive
+2026-10-01,Rohini,Value 20-pack,431,669,428.000000,Seasonal naive
+2026-10-01,Rohini,XL 12-pack,613,742,581.000000,Seasonal naive
+2026-11-01,Dwarka,Overnight 10-pack,436,467,431.000000,Seasonal naive
+2026-11-01,Dwarka,Regular 8-pack,686,898,610.000000,Seasonal naive
+2026-11-01,Dwarka,Value 20-pack,437,489,386.000000,Seasonal naive
+2026-11-01,Dwarka,XL 12-pack,534,745,552.000000,Seasonal naive
+2026-11-01,Faridabad,Overnight 10-pack,403,514,442.000000,Seasonal naive
+2026-11-01,Faridabad,Regular 8-pack,571,801,516.000000,Seasonal naive
+2026-11-01,Faridabad,Value 20-pack,328,328,328.000000,Seasonal naive
+2026-11-01,Faridabad,XL 12-pack,439,622,400.000000,Seasonal naive
+2026-11-01,Ghaziabad,Overnight 10-pack,382,564,337.000000,Seasonal naive
+2026-11-01,Ghaziabad,Regular 8-pack,626,859,660.000000,Seasonal naive
+2026-11-01,Ghaziabad,Value 20-pack,306,350,350.000000,Seasonal naive
+2026-11-01,Ghaziabad,XL 12-pack,547,772,440.000000,Seasonal naive
+2026-11-01,Gurugram,Overnight 10-pack,489,489,489.000000,Seasonal naive
+2026-11-01,Gurugram,Regular 8-pack,815,867,791.000000,Seasonal naive
+2026-11-01,Gurugram,Value 20-pack,410,410,406.000000,Seasonal naive
+2026-11-01,Gurugram,XL 12-pack,614,910,643.000000,Seasonal naive
+2026-11-01,Noida,Overnight 10-pack,563,632,549.000000,Seasonal naive
+2026-11-01,Noida,Regular 8-pack,672,748,748.000000,Seasonal naive
+2026-11-01,Noida,Value 20-pack,425,620,409.000000,Seasonal naive
+2026-11-01,Noida,XL 12-pack,752,845,574.000000,Seasonal naive
+2026-11-01,Rohini,Overnight 10-pack,466,466,466.000000,Seasonal naive
+2026-11-01,Rohini,Regular 8-pack,690,898,709.000000,Seasonal naive
+2026-11-01,Rohini,Value 20-pack,427,528,433.000000,Seasonal naive
+2026-11-01,Rohini,XL 12-pack,565,803,622.000000,Seasonal naive
+2026-12-01,Dwarka,Overnight 10-pack,497,519,512.000000,Seasonal naive
+2026-12-01,Dwarka,Regular 8-pack,634,634,634.000000,Seasonal naive
+2026-12-01,Dwarka,Value 20-pack,312,393,366.000000,Seasonal naive
+2026-12-01,Dwarka,XL 12-pack,553,845,480.000000,Seasonal naive
+2026-12-01,Faridabad,Overnight 10-pack,396,540,375.000000,Seasonal naive
+2026-12-01,Faridabad,Regular 8-pack,604,658,501.000000,Seasonal naive
+2026-12-01,Faridabad,Value 20-pack,313,313,313.000000,Seasonal naive
+2026-12-01,Faridabad,XL 12-pack,433,557,403.000000,Seasonal naive
+2026-12-01,Ghaziabad,Overnight 10-pack,392,623,367.000000,Seasonal naive
+2026-12-01,Ghaziabad,Regular 8-pack,704,965,567.000000,Seasonal naive
+2026-12-01,Ghaziabad,Value 20-pack,286,570,327.000000,Seasonal naive
+2026-12-01,Ghaziabad,XL 12-pack,552,776,521.000000,Seasonal naive
+2026-12-01,Gurugram,Overnight 10-pack,493,493,481.000000,Seasonal naive
+2026-12-01,Gurugram,Regular 8-pack,743,802,796.000000,Seasonal naive
+2026-12-01,Gurugram,Value 20-pack,462,554,434.000000,Seasonal naive
+2026-12-01,Gurugram,XL 12-pack,689,763,595.000000,Seasonal naive
+2026-12-01,Noida,Overnight 10-pack,507,638,521.000000,Seasonal naive
+2026-12-01,Noida,Regular 8-pack,743,836,836.000000,Seasonal naive
+2026-12-01,Noida,Value 20-pack,379,379,379.000000,Seasonal naive
+2026-12-01,Noida,XL 12-pack,675,688,615.000000,Seasonal naive
+2026-12-01,Rohini,Overnight 10-pack,504,504,504.000000,Seasonal naive
+2026-12-01,Rohini,Regular 8-pack,797,817,786.000000,Seasonal naive
+2026-12-01,Rohini,Value 20-pack,391,614,383.000000,Seasonal naive
+2026-12-01,Rohini,XL 12-pack,623,915,584.000000,Seasonal naive
+2026-07-01,Dwarka,Overnight 10-pack,475,475,452.666667,Trailing 3-month mean
+2026-07-01,Dwarka,Regular 8-pack,853,1024,661.666667,Trailing 3-month mean
+2026-07-01,Dwarka,Value 20-pack,338,468,412.666667,Trailing 3-month mean
+2026-07-01,Dwarka,XL 12-pack,551,602,535.333333,Trailing 3-month mean
+2026-07-01,Faridabad,Overnight 10-pack,327,411,399.000000,Trailing 3-month mean
+2026-07-01,Faridabad,Regular 8-pack,648,648,648.000000,Trailing 3-month mean
+2026-07-01,Faridabad,Value 20-pack,410,418,382.333333,Trailing 3-month mean
+2026-07-01,Faridabad,XL 12-pack,500,732,553.666667,Trailing 3-month mean
+2026-07-01,Ghaziabad,Overnight 10-pack,376,376,376.000000,Trailing 3-month mean
+2026-07-01,Ghaziabad,Regular 8-pack,634,938,722.666667,Trailing 3-month mean
+2026-07-01,Ghaziabad,Value 20-pack,381,514,402.000000,Trailing 3-month mean
+2026-07-01,Ghaziabad,XL 12-pack,501,501,501.000000,Trailing 3-month mean
+2026-07-01,Gurugram,Overnight 10-pack,545,690,528.333333,Trailing 3-month mean
+2026-07-01,Gurugram,Regular 8-pack,877,930,871.000000,Trailing 3-month mean
+2026-07-01,Gurugram,Value 20-pack,457,502,454.000000,Trailing 3-month mean
+2026-07-01,Gurugram,XL 12-pack,661,661,661.000000,Trailing 3-month mean
+2026-07-01,Noida,Overnight 10-pack,507,605,525.666667,Trailing 3-month mean
+2026-07-01,Noida,Regular 8-pack,954,962,962.000000,Trailing 3-month mean
+2026-07-01,Noida,Value 20-pack,450,535,514.000000,Trailing 3-month mean
+2026-07-01,Noida,XL 12-pack,708,760,666.333333,Trailing 3-month mean
+2026-07-01,Rohini,Overnight 10-pack,528,622,540.666667,Trailing 3-month mean
+2026-07-01,Rohini,Regular 8-pack,773,1003,720.666667,Trailing 3-month mean
+2026-07-01,Rohini,Value 20-pack,439,574,448.666667,Trailing 3-month mean
+2026-07-01,Rohini,XL 12-pack,721,856,732.000000,Trailing 3-month mean
+2026-08-01,Dwarka,Overnight 10-pack,451,572,478.333333,Trailing 3-month mean
+2026-08-01,Dwarka,Regular 8-pack,813,843,738.666667,Trailing 3-month mean
+2026-08-01,Dwarka,Value 20-pack,368,522,399.333333,Trailing 3-month mean
+2026-08-01,Dwarka,XL 12-pack,534,534,528.333333,Trailing 3-month mean
+2026-08-01,Faridabad,Overnight 10-pack,382,382,368.666667,Trailing 3-month mean
+2026-08-01,Faridabad,Regular 8-pack,638,785,706.000000,Trailing 3-month mean
+2026-08-01,Faridabad,Value 20-pack,377,457,399.333333,Trailing 3-month mean
+2026-08-01,Faridabad,XL 12-pack,442,612,537.666667,Trailing 3-month mean
+2026-08-01,Ghaziabad,Overnight 10-pack,392,458,413.333333,Trailing 3-month mean
+2026-08-01,Ghaziabad,Regular 8-pack,724,724,706.666667,Trailing 3-month mean
+2026-08-01,Ghaziabad,Value 20-pack,350,350,350.000000,Trailing 3-month mean
+2026-08-01,Ghaziabad,XL 12-pack,512,714,530.666667,Trailing 3-month mean
+2026-08-01,Gurugram,Overnight 10-pack,579,700,519.000000,Trailing 3-month mean
+2026-08-01,Gurugram,Regular 8-pack,935,951,820.000000,Trailing 3-month mean
+2026-08-01,Gurugram,Value 20-pack,486,629,465.000000,Trailing 3-month mean
+2026-08-01,Gurugram,XL 12-pack,784,859,702.000000,Trailing 3-month mean
+2026-08-01,Noida,Overnight 10-pack,473,474,474.000000,Trailing 3-month mean
+2026-08-01,Noida,Regular 8-pack,719,719,719.000000,Trailing 3-month mean
+2026-08-01,Noida,Value 20-pack,482,602,494.666667,Trailing 3-month mean
+2026-08-01,Noida,XL 12-pack,674,766,669.333333,Trailing 3-month mean
+2026-08-01,Rohini,Overnight 10-pack,527,527,527.000000,Trailing 3-month mean
+2026-08-01,Rohini,Regular 8-pack,730,997,753.000000,Trailing 3-month mean
+2026-08-01,Rohini,Value 20-pack,442,442,442.000000,Trailing 3-month mean
+2026-08-01,Rohini,XL 12-pack,575,575,575.000000,Trailing 3-month mean
+2026-09-01,Dwarka,Overnight 10-pack,442,643,478.000000,Trailing 3-month mean
+2026-09-01,Dwarka,Regular 8-pack,746,984,780.000000,Trailing 3-month mean
+2026-09-01,Dwarka,Value 20-pack,344,517,367.333333,Trailing 3-month mean
+2026-09-01,Dwarka,XL 12-pack,558,558,533.333333,Trailing 3-month mean
+2026-09-01,Faridabad,Overnight 10-pack,331,477,362.000000,Trailing 3-month mean
+2026-09-01,Faridabad,Regular 8-pack,658,861,677.333333,Trailing 3-month mean
+2026-09-01,Faridabad,Value 20-pack,420,462,404.666667,Trailing 3-month mean
+2026-09-01,Faridabad,XL 12-pack,511,539,496.666667,Trailing 3-month mean
+2026-09-01,Ghaziabad,Overnight 10-pack,377,488,406.000000,Trailing 3-month mean
+2026-09-01,Ghaziabad,Regular 8-pack,636,636,636.000000,Trailing 3-month mean
+2026-09-01,Ghaziabad,Value 20-pack,331,529,375.333333,Trailing 3-month mean
+2026-09-01,Ghaziabad,XL 12-pack,428,428,428.000000,Trailing 3-month mean
+2026-09-01,Gurugram,Overnight 10-pack,507,507,507.000000,Trailing 3-month mean
+2026-09-01,Gurugram,Regular 8-pack,911,970,829.333333,Trailing 3-month mean
+2026-09-01,Gurugram,Value 20-pack,481,481,468.333333,Trailing 3-month mean
+2026-09-01,Gurugram,XL 12-pack,572,572,572.000000,Trailing 3-month mean
+2026-09-01,Noida,Overnight 10-pack,487,699,506.666667,Trailing 3-month mean
+2026-09-01,Noida,Regular 8-pack,823,823,823.000000,Trailing 3-month mean
+2026-09-01,Noida,Value 20-pack,465,601,489.666667,Trailing 3-month mean
+2026-09-01,Noida,XL 12-pack,681,731,688.333333,Trailing 3-month mean
+2026-09-01,Rohini,Overnight 10-pack,498,498,498.000000,Trailing 3-month mean
+2026-09-01,Rohini,Regular 8-pack,762,967,742.666667,Trailing 3-month mean
+2026-09-01,Rohini,Value 20-pack,472,472,452.333333,Trailing 3-month mean
+2026-09-01,Rohini,XL 12-pack,682,925,657.333333,Trailing 3-month mean
+2026-10-01,Dwarka,Overnight 10-pack,470,673,456.000000,Trailing 3-month mean
+2026-10-01,Dwarka,Regular 8-pack,736,775,775.000000,Trailing 3-month mean
+2026-10-01,Dwarka,Value 20-pack,383,451,350.000000,Trailing 3-month mean
+2026-10-01,Dwarka,XL 12-pack,561,561,547.666667,Trailing 3-month mean
+2026-10-01,Faridabad,Overnight 10-pack,374,522,346.666667,Trailing 3-month mean
+2026-10-01,Faridabad,Regular 8-pack,632,713,648.000000,Trailing 3-month mean
+2026-10-01,Faridabad,Value 20-pack,396,480,402.333333,Trailing 3-month mean
+2026-10-01,Faridabad,XL 12-pack,417,749,484.333333,Trailing 3-month mean
+2026-10-01,Ghaziabad,Overnight 10-pack,367,390,381.666667,Trailing 3-month mean
+2026-10-01,Ghaziabad,Regular 8-pack,573,817,664.666667,Trailing 3-month mean
+2026-10-01,Ghaziabad,Value 20-pack,357,432,354.000000,Trailing 3-month mean
+2026-10-01,Ghaziabad,XL 12-pack,506,532,480.333333,Trailing 3-month mean
+2026-10-01,Gurugram,Overnight 10-pack,511,511,511.000000,Trailing 3-month mean
+2026-10-01,Gurugram,Regular 8-pack,762,762,762.000000,Trailing 3-month mean
+2026-10-01,Gurugram,Value 20-pack,482,633,474.666667,Trailing 3-month mean
+2026-10-01,Gurugram,XL 12-pack,537,537,537.000000,Trailing 3-month mean
+2026-10-01,Noida,Overnight 10-pack,494,663,489.000000,Trailing 3-month mean
+2026-10-01,Noida,Regular 8-pack,869,1019,832.000000,Trailing 3-month mean
+2026-10-01,Noida,Value 20-pack,405,537,465.666667,Trailing 3-month mean
+2026-10-01,Noida,XL 12-pack,546,546,546.000000,Trailing 3-month mean
+2026-10-01,Rohini,Overnight 10-pack,530,530,517.666667,Trailing 3-month mean
+2026-10-01,Rohini,Regular 8-pack,717,766,755.000000,Trailing 3-month mean
+2026-10-01,Rohini,Value 20-pack,431,669,451.000000,Trailing 3-month mean
+2026-10-01,Rohini,XL 12-pack,613,742,659.333333,Trailing 3-month mean
+2026-11-01,Dwarka,Overnight 10-pack,436,467,454.333333,Trailing 3-month mean
+2026-11-01,Dwarka,Regular 8-pack,686,898,765.000000,Trailing 3-month mean
+2026-11-01,Dwarka,Value 20-pack,437,489,365.000000,Trailing 3-month mean
+2026-11-01,Dwarka,XL 12-pack,534,745,551.000000,Trailing 3-month mean
+2026-11-01,Faridabad,Overnight 10-pack,403,514,362.333333,Trailing 3-month mean
+2026-11-01,Faridabad,Regular 8-pack,571,801,642.666667,Trailing 3-month mean
+2026-11-01,Faridabad,Value 20-pack,328,328,328.000000,Trailing 3-month mean
+2026-11-01,Faridabad,XL 12-pack,439,622,456.666667,Trailing 3-month mean
+2026-11-01,Ghaziabad,Overnight 10-pack,382,564,378.666667,Trailing 3-month mean
+2026-11-01,Ghaziabad,Regular 8-pack,626,859,644.333333,Trailing 3-month mean
+2026-11-01,Ghaziabad,Value 20-pack,306,350,346.000000,Trailing 3-month mean
+2026-11-01,Ghaziabad,XL 12-pack,547,772,482.000000,Trailing 3-month mean
+2026-11-01,Gurugram,Overnight 10-pack,489,489,489.000000,Trailing 3-month mean
+2026-11-01,Gurugram,Regular 8-pack,815,867,867.000000,Trailing 3-month mean
+2026-11-01,Gurugram,Value 20-pack,410,410,410.000000,Trailing 3-month mean
+2026-11-01,Gurugram,XL 12-pack,614,910,631.000000,Trailing 3-month mean
+2026-11-01,Noida,Overnight 10-pack,563,632,484.666667,Trailing 3-month mean
+2026-11-01,Noida,Regular 8-pack,672,748,748.000000,Trailing 3-month mean
+2026-11-01,Noida,Value 20-pack,425,620,450.666667,Trailing 3-month mean
+2026-11-01,Noida,XL 12-pack,752,845,633.666667,Trailing 3-month mean
+2026-11-01,Rohini,Overnight 10-pack,466,466,466.000000,Trailing 3-month mean
+2026-11-01,Rohini,Regular 8-pack,690,898,736.333333,Trailing 3-month mean
+2026-11-01,Rohini,Value 20-pack,427,528,448.333333,Trailing 3-month mean
+2026-11-01,Rohini,XL 12-pack,565,803,623.333333,Trailing 3-month mean
+2026-12-01,Dwarka,Overnight 10-pack,497,519,449.333333,Trailing 3-month mean
+2026-12-01,Dwarka,Regular 8-pack,634,634,634.000000,Trailing 3-month mean
+2026-12-01,Dwarka,Value 20-pack,312,393,388.000000,Trailing 3-month mean
+2026-12-01,Dwarka,XL 12-pack,553,845,551.000000,Trailing 3-month mean
+2026-12-01,Faridabad,Overnight 10-pack,396,540,369.333333,Trailing 3-month mean
+2026-12-01,Faridabad,Regular 8-pack,604,658,620.333333,Trailing 3-month mean
+2026-12-01,Faridabad,Value 20-pack,313,313,313.000000,Trailing 3-month mean
+2026-12-01,Faridabad,XL 12-pack,433,557,455.666667,Trailing 3-month mean
+2026-12-01,Ghaziabad,Overnight 10-pack,392,623,375.333333,Trailing 3-month mean
+2026-12-01,Ghaziabad,Regular 8-pack,704,965,611.666667,Trailing 3-month mean
+2026-12-01,Ghaziabad,Value 20-pack,286,570,331.333333,Trailing 3-month mean
+2026-12-01,Ghaziabad,XL 12-pack,552,776,493.666667,Trailing 3-month mean
+2026-12-01,Gurugram,Overnight 10-pack,493,493,493.000000,Trailing 3-month mean
+2026-12-01,Gurugram,Regular 8-pack,743,802,802.000000,Trailing 3-month mean
+2026-12-01,Gurugram,Value 20-pack,462,554,457.666667,Trailing 3-month mean
+2026-12-01,Gurugram,XL 12-pack,689,763,574.333333,Trailing 3-month mean
+2026-12-01,Noida,Overnight 10-pack,507,638,514.666667,Trailing 3-month mean
+2026-12-01,Noida,Regular 8-pack,743,836,788.000000,Trailing 3-month mean
+2026-12-01,Noida,Value 20-pack,379,379,379.000000,Trailing 3-month mean
+2026-12-01,Noida,XL 12-pack,675,688,659.666667,Trailing 3-month mean
+2026-12-01,Rohini,Overnight 10-pack,504,504,498.000000,Trailing 3-month mean
+2026-12-01,Rohini,Regular 8-pack,797,817,723.000000,Trailing 3-month mean
+2026-12-01,Rohini,Value 20-pack,391,614,443.333333,Trailing 3-month mean
+2026-12-01,Rohini,XL 12-pack,623,915,620.000000,Trailing 3-month mean
+2026-07-01,Dwarka,Overnight 10-pack,475,475,438.227387,Linear Regression
+2026-07-01,Dwarka,Regular 8-pack,853,1024,810.634601,Linear Regression
+2026-07-01,Dwarka,Value 20-pack,338,468,372.212046,Linear Regression
+2026-07-01,Dwarka,XL 12-pack,551,602,479.705150,Linear Regression
+2026-07-01,Faridabad,Overnight 10-pack,327,411,334.883252,Linear Regression
+2026-07-01,Faridabad,Regular 8-pack,648,648,648.000000,Linear Regression
+2026-07-01,Faridabad,Value 20-pack,410,418,387.552133,Linear Regression
+2026-07-01,Faridabad,XL 12-pack,500,732,552.516889,Linear Regression
+2026-07-01,Ghaziabad,Overnight 10-pack,376,376,365.871695,Linear Regression
+2026-07-01,Ghaziabad,Regular 8-pack,634,938,683.829976,Linear Regression
+2026-07-01,Ghaziabad,Value 20-pack,381,514,369.797477,Linear Regression
+2026-07-01,Ghaziabad,XL 12-pack,501,501,484.957956,Linear Regression
+2026-07-01,Gurugram,Overnight 10-pack,545,690,519.103590,Linear Regression
+2026-07-01,Gurugram,Regular 8-pack,877,930,800.726075,Linear Regression
+2026-07-01,Gurugram,Value 20-pack,457,502,458.282405,Linear Regression
+2026-07-01,Gurugram,XL 12-pack,661,661,661.000000,Linear Regression
+2026-07-01,Noida,Overnight 10-pack,507,605,541.998021,Linear Regression
+2026-07-01,Noida,Regular 8-pack,954,962,896.550376,Linear Regression
+2026-07-01,Noida,Value 20-pack,450,535,458.572469,Linear Regression
+2026-07-01,Noida,XL 12-pack,708,760,674.807514,Linear Regression
+2026-07-01,Rohini,Overnight 10-pack,528,622,527.537828,Linear Regression
+2026-07-01,Rohini,Regular 8-pack,773,1003,755.976394,Linear Regression
+2026-07-01,Rohini,Value 20-pack,439,574,450.616312,Linear Regression
+2026-07-01,Rohini,XL 12-pack,721,856,692.542186,Linear Regression
+2026-08-01,Dwarka,Overnight 10-pack,451,572,469.737578,Linear Regression
+2026-08-01,Dwarka,Regular 8-pack,813,843,746.172000,Linear Regression
+2026-08-01,Dwarka,Value 20-pack,368,522,407.259834,Linear Regression
+2026-08-01,Dwarka,XL 12-pack,534,534,534.000000,Linear Regression
+2026-08-01,Faridabad,Overnight 10-pack,382,382,350.966404,Linear Regression
+2026-08-01,Faridabad,Regular 8-pack,638,785,649.705696,Linear Regression
+2026-08-01,Faridabad,Value 20-pack,377,457,378.816295,Linear Regression
+2026-08-01,Faridabad,XL 12-pack,442,612,445.358788,Linear Regression
+2026-08-01,Ghaziabad,Overnight 10-pack,392,458,374.850735,Linear Regression
+2026-08-01,Ghaziabad,Regular 8-pack,724,724,715.450927,Linear Regression
+2026-08-01,Ghaziabad,Value 20-pack,350,350,350.000000,Linear Regression
+2026-08-01,Ghaziabad,XL 12-pack,512,714,529.853925,Linear Regression
+2026-08-01,Gurugram,Overnight 10-pack,579,700,565.418738,Linear Regression
+2026-08-01,Gurugram,Regular 8-pack,935,951,837.671948,Linear Regression
+2026-08-01,Gurugram,Value 20-pack,486,629,496.984016,Linear Regression
+2026-08-01,Gurugram,XL 12-pack,784,859,738.622567,Linear Regression
+2026-08-01,Noida,Overnight 10-pack,473,474,455.577127,Linear Regression
+2026-08-01,Noida,Regular 8-pack,719,719,719.000000,Linear Regression
+2026-08-01,Noida,Value 20-pack,482,602,511.025767,Linear Regression
+2026-08-01,Noida,XL 12-pack,674,766,636.313382,Linear Regression
+2026-08-01,Rohini,Overnight 10-pack,527,527,527.000000,Linear Regression
+2026-08-01,Rohini,Regular 8-pack,730,997,733.706358,Linear Regression
+2026-08-01,Rohini,Value 20-pack,442,442,429.547581,Linear Regression
+2026-08-01,Rohini,XL 12-pack,575,575,575.000000,Linear Regression
+2026-09-01,Dwarka,Overnight 10-pack,442,643,468.578766,Linear Regression
+2026-09-01,Dwarka,Regular 8-pack,746,984,776.352974,Linear Regression
+2026-09-01,Dwarka,Value 20-pack,344,517,349.712561,Linear Regression
+2026-09-01,Dwarka,XL 12-pack,558,558,507.715697,Linear Regression
+2026-09-01,Faridabad,Overnight 10-pack,331,477,308.605531,Linear Regression
+2026-09-01,Faridabad,Regular 8-pack,658,861,665.241994,Linear Regression
+2026-09-01,Faridabad,Value 20-pack,420,462,385.800270,Linear Regression
+2026-09-01,Faridabad,XL 12-pack,511,539,474.353307,Linear Regression
+2026-09-01,Ghaziabad,Overnight 10-pack,377,488,350.395324,Linear Regression
+2026-09-01,Ghaziabad,Regular 8-pack,636,636,636.000000,Linear Regression
+2026-09-01,Ghaziabad,Value 20-pack,331,529,341.139058,Linear Regression
+2026-09-01,Ghaziabad,XL 12-pack,428,428,428.000000,Linear Regression
+2026-09-01,Gurugram,Overnight 10-pack,507,507,507.000000,Linear Regression
+2026-09-01,Gurugram,Regular 8-pack,911,970,879.777226,Linear Regression
+2026-09-01,Gurugram,Value 20-pack,481,481,476.365755,Linear Regression
+2026-09-01,Gurugram,XL 12-pack,572,572,572.000000,Linear Regression
+2026-09-01,Noida,Overnight 10-pack,487,699,536.724752,Linear Regression
+2026-09-01,Noida,Regular 8-pack,823,823,774.230507,Linear Regression
+2026-09-01,Noida,Value 20-pack,465,601,470.312605,Linear Regression
+2026-09-01,Noida,XL 12-pack,681,731,670.748696,Linear Regression
+2026-09-01,Rohini,Overnight 10-pack,498,498,497.086367,Linear Regression
+2026-09-01,Rohini,Regular 8-pack,762,967,771.291225,Linear Regression
+2026-09-01,Rohini,Value 20-pack,472,472,444.031502,Linear Regression
+2026-09-01,Rohini,XL 12-pack,682,925,661.336131,Linear Regression
+2026-10-01,Dwarka,Overnight 10-pack,470,673,480.700859,Linear Regression
+2026-10-01,Dwarka,Regular 8-pack,736,775,701.396857,Linear Regression
+2026-10-01,Dwarka,Value 20-pack,383,451,366.597326,Linear Regression
+2026-10-01,Dwarka,XL 12-pack,561,561,535.679361,Linear Regression
+2026-10-01,Faridabad,Overnight 10-pack,374,522,384.286818,Linear Regression
+2026-10-01,Faridabad,Regular 8-pack,632,713,588.002857,Linear Regression
+2026-10-01,Faridabad,Value 20-pack,396,480,356.290398,Linear Regression
+2026-10-01,Faridabad,XL 12-pack,417,749,461.582282,Linear Regression
+2026-10-01,Ghaziabad,Overnight 10-pack,367,390,325.660675,Linear Regression
+2026-10-01,Ghaziabad,Regular 8-pack,573,817,612.591490,Linear Regression
+2026-10-01,Ghaziabad,Value 20-pack,357,432,344.858823,Linear Regression
+2026-10-01,Ghaziabad,XL 12-pack,506,532,439.995404,Linear Regression
+2026-10-01,Gurugram,Overnight 10-pack,511,511,480.720864,Linear Regression
+2026-10-01,Gurugram,Regular 8-pack,762,762,734.234528,Linear Regression
+2026-10-01,Gurugram,Value 20-pack,482,633,478.639007,Linear Regression
+2026-10-01,Gurugram,XL 12-pack,537,537,537.000000,Linear Regression
+2026-10-01,Noida,Overnight 10-pack,494,663,487.770601,Linear Regression
+2026-10-01,Noida,Regular 8-pack,869,1019,836.468779,Linear Regression
+2026-10-01,Noida,Value 20-pack,405,537,423.741928,Linear Regression
+2026-10-01,Noida,XL 12-pack,546,546,546.000000,Linear Regression
+2026-10-01,Rohini,Overnight 10-pack,530,530,505.696682,Linear Regression
+2026-10-01,Rohini,Regular 8-pack,717,766,666.486635,Linear Regression
+2026-10-01,Rohini,Value 20-pack,431,669,452.771347,Linear Regression
+2026-10-01,Rohini,XL 12-pack,613,742,577.088550,Linear Regression
+2026-11-01,Dwarka,Overnight 10-pack,436,467,382.249467,Linear Regression
+2026-11-01,Dwarka,Regular 8-pack,686,898,694.204025,Linear Regression
+2026-11-01,Dwarka,Value 20-pack,437,489,403.677277,Linear Regression
+2026-11-01,Dwarka,XL 12-pack,534,745,541.358399,Linear Regression
+2026-11-01,Faridabad,Overnight 10-pack,403,514,399.209428,Linear Regression
+2026-11-01,Faridabad,Regular 8-pack,571,801,615.325267,Linear Regression
+2026-11-01,Faridabad,Value 20-pack,328,328,314.182085,Linear Regression
+2026-11-01,Faridabad,XL 12-pack,439,622,424.513062,Linear Regression
+2026-11-01,Ghaziabad,Overnight 10-pack,382,564,413.257795,Linear Regression
+2026-11-01,Ghaziabad,Regular 8-pack,626,859,645.560658,Linear Regression
+2026-11-01,Ghaziabad,Value 20-pack,306,350,283.438070,Linear Regression
+2026-11-01,Ghaziabad,XL 12-pack,547,772,548.745772,Linear Regression
+2026-11-01,Gurugram,Overnight 10-pack,489,489,489.000000,Linear Regression
+2026-11-01,Gurugram,Regular 8-pack,815,867,775.256123,Linear Regression
+2026-11-01,Gurugram,Value 20-pack,410,410,408.763850,Linear Regression
+2026-11-01,Gurugram,XL 12-pack,614,910,633.080010,Linear Regression
+2026-11-01,Noida,Overnight 10-pack,563,632,536.764282,Linear Regression
+2026-11-01,Noida,Regular 8-pack,672,748,712.166610,Linear Regression
+2026-11-01,Noida,Value 20-pack,425,620,454.509841,Linear Regression
+2026-11-01,Noida,XL 12-pack,752,845,678.648540,Linear Regression
+2026-11-01,Rohini,Overnight 10-pack,466,466,466.000000,Linear Regression
+2026-11-01,Rohini,Regular 8-pack,690,898,700.293398,Linear Regression
+2026-11-01,Rohini,Value 20-pack,427,528,434.913217,Linear Regression
+2026-11-01,Rohini,XL 12-pack,565,803,621.064793,Linear Regression
+2026-12-01,Dwarka,Overnight 10-pack,497,519,469.779316,Linear Regression
+2026-12-01,Dwarka,Regular 8-pack,634,634,628.122131,Linear Regression
+2026-12-01,Dwarka,Value 20-pack,312,393,298.858062,Linear Regression
+2026-12-01,Dwarka,XL 12-pack,553,845,589.273617,Linear Regression
+2026-12-01,Faridabad,Overnight 10-pack,396,540,401.361511,Linear Regression
+2026-12-01,Faridabad,Regular 8-pack,604,658,589.113622,Linear Regression
+2026-12-01,Faridabad,Value 20-pack,313,313,313.000000,Linear Regression
+2026-12-01,Faridabad,XL 12-pack,433,557,429.309849,Linear Regression
+2026-12-01,Ghaziabad,Overnight 10-pack,392,623,399.894039,Linear Regression
+2026-12-01,Ghaziabad,Regular 8-pack,704,965,714.802248,Linear Regression
+2026-12-01,Ghaziabad,Value 20-pack,286,570,332.223420,Linear Regression
+2026-12-01,Ghaziabad,XL 12-pack,552,776,575.276583,Linear Regression
+2026-12-01,Gurugram,Overnight 10-pack,493,493,470.835325,Linear Regression
+2026-12-01,Gurugram,Regular 8-pack,743,802,752.991739,Linear Regression
+2026-12-01,Gurugram,Value 20-pack,462,554,451.695642,Linear Regression
+2026-12-01,Gurugram,XL 12-pack,689,763,639.440426,Linear Regression
+2026-12-01,Noida,Overnight 10-pack,507,638,523.056814,Linear Regression
+2026-12-01,Noida,Regular 8-pack,743,836,728.628321,Linear Regression
+2026-12-01,Noida,Value 20-pack,379,379,379.000000,Linear Regression
+2026-12-01,Noida,XL 12-pack,675,688,639.531981,Linear Regression
+2026-12-01,Rohini,Overnight 10-pack,504,504,470.606149,Linear Regression
+2026-12-01,Rohini,Regular 8-pack,797,817,723.049725,Linear Regression
+2026-12-01,Rohini,Value 20-pack,391,614,444.604486,Linear Regression
+2026-12-01,Rohini,XL 12-pack,623,915,643.192883,Linear Regression
+2026-07-01,Dwarka,Overnight 10-pack,475,475,451.300000,Decision Tree
+2026-07-01,Dwarka,Regular 8-pack,853,1024,684.815789,Decision Tree
+2026-07-01,Dwarka,Value 20-pack,338,468,449.551724,Decision Tree
+2026-07-01,Dwarka,XL 12-pack,551,602,501.138889,Decision Tree
+2026-07-01,Faridabad,Overnight 10-pack,327,411,411.000000,Decision Tree
+2026-07-01,Faridabad,Regular 8-pack,648,648,628.657895,Decision Tree
+2026-07-01,Faridabad,Value 20-pack,410,418,400.545455,Decision Tree
+2026-07-01,Faridabad,XL 12-pack,500,732,531.962963,Decision Tree
+2026-07-01,Ghaziabad,Overnight 10-pack,376,376,373.857143,Decision Tree
+2026-07-01,Ghaziabad,Regular 8-pack,634,938,557.653846,Decision Tree
+2026-07-01,Ghaziabad,Value 20-pack,381,514,413.166667,Decision Tree
+2026-07-01,Ghaziabad,XL 12-pack,501,501,501.000000,Decision Tree
+2026-07-01,Gurugram,Overnight 10-pack,545,690,481.981982,Decision Tree
+2026-07-01,Gurugram,Regular 8-pack,877,930,865.260870,Decision Tree
+2026-07-01,Gurugram,Value 20-pack,457,502,481.981982,Decision Tree
+2026-07-01,Gurugram,XL 12-pack,661,661,628.657895,Decision Tree
+2026-07-01,Noida,Overnight 10-pack,507,605,539.680000,Decision Tree
+2026-07-01,Noida,Regular 8-pack,954,962,865.260870,Decision Tree
+2026-07-01,Noida,Value 20-pack,450,535,432.923077,Decision Tree
+2026-07-01,Noida,XL 12-pack,708,760,684.815789,Decision Tree
+2026-07-01,Rohini,Overnight 10-pack,528,622,501.138889,Decision Tree
+2026-07-01,Rohini,Regular 8-pack,773,1003,624.000000,Decision Tree
+2026-07-01,Rohini,Value 20-pack,439,574,432.923077,Decision Tree
+2026-07-01,Rohini,XL 12-pack,721,856,797.218750,Decision Tree
+2026-08-01,Dwarka,Overnight 10-pack,451,572,481.981982,Decision Tree
+2026-08-01,Dwarka,Regular 8-pack,813,843,797.218750,Decision Tree
+2026-08-01,Dwarka,Value 20-pack,368,522,393.236364,Decision Tree
+2026-08-01,Dwarka,XL 12-pack,534,534,534.000000,Decision Tree
+2026-08-01,Faridabad,Overnight 10-pack,382,382,377.214286,Decision Tree
+2026-08-01,Faridabad,Regular 8-pack,638,785,684.815789,Decision Tree
+2026-08-01,Faridabad,Value 20-pack,377,457,413.166667,Decision Tree
+2026-08-01,Faridabad,XL 12-pack,442,612,432.923077,Decision Tree
+2026-08-01,Ghaziabad,Overnight 10-pack,392,458,377.214286,Decision Tree
+2026-08-01,Ghaziabad,Regular 8-pack,724,724,630.526316,Decision Tree
+2026-08-01,Ghaziabad,Value 20-pack,350,350,350.000000,Decision Tree
+2026-08-01,Ghaziabad,XL 12-pack,512,714,501.138889,Decision Tree
+2026-08-01,Gurugram,Overnight 10-pack,579,700,481.981982,Decision Tree
+2026-08-01,Gurugram,Regular 8-pack,935,951,865.260870,Decision Tree
+2026-08-01,Gurugram,Value 20-pack,486,629,481.981982,Decision Tree
+2026-08-01,Gurugram,XL 12-pack,784,859,684.815789,Decision Tree
+2026-08-01,Noida,Overnight 10-pack,473,474,451.300000,Decision Tree
+2026-08-01,Noida,Regular 8-pack,719,719,684.363636,Decision Tree
+2026-08-01,Noida,Value 20-pack,482,602,481.981982,Decision Tree
+2026-08-01,Noida,XL 12-pack,674,766,624.000000,Decision Tree
+2026-08-01,Rohini,Overnight 10-pack,527,527,527.000000,Decision Tree
+2026-08-01,Rohini,Regular 8-pack,730,997,797.218750,Decision Tree
+2026-08-01,Rohini,Value 20-pack,442,442,428.888889,Decision Tree
+2026-08-01,Rohini,XL 12-pack,575,575,575.000000,Decision Tree
+2026-09-01,Dwarka,Overnight 10-pack,442,643,489.878788,Decision Tree
+2026-09-01,Dwarka,Regular 8-pack,746,984,804.529412,Decision Tree
+2026-09-01,Dwarka,Value 20-pack,344,517,336.018519,Decision Tree
+2026-09-01,Dwarka,XL 12-pack,558,558,501.138889,Decision Tree
+2026-09-01,Faridabad,Overnight 10-pack,331,477,336.018519,Decision Tree
+2026-09-01,Faridabad,Regular 8-pack,658,861,630.526316,Decision Tree
+2026-09-01,Faridabad,Value 20-pack,420,462,393.236364,Decision Tree
+2026-09-01,Faridabad,XL 12-pack,511,539,539.000000,Decision Tree
+2026-09-01,Ghaziabad,Overnight 10-pack,377,488,377.214286,Decision Tree
+2026-09-01,Ghaziabad,Regular 8-pack,636,636,628.657895,Decision Tree
+2026-09-01,Ghaziabad,Value 20-pack,331,529,336.018519,Decision Tree
+2026-09-01,Ghaziabad,XL 12-pack,428,428,428.000000,Decision Tree
+2026-09-01,Gurugram,Overnight 10-pack,507,507,481.981982,Decision Tree
+2026-09-01,Gurugram,Regular 8-pack,911,970,804.529412,Decision Tree
+2026-09-01,Gurugram,Value 20-pack,481,481,481.000000,Decision Tree
+2026-09-01,Gurugram,XL 12-pack,572,572,572.000000,Decision Tree
+2026-09-01,Noida,Overnight 10-pack,487,699,489.878788,Decision Tree
+2026-09-01,Noida,Regular 8-pack,823,823,823.000000,Decision Tree
+2026-09-01,Noida,Value 20-pack,465,601,481.981982,Decision Tree
+2026-09-01,Noida,XL 12-pack,681,731,684.815789,Decision Tree
+2026-09-01,Rohini,Overnight 10-pack,498,498,498.000000,Decision Tree
+2026-09-01,Rohini,Regular 8-pack,762,967,729.142857,Decision Tree
+2026-09-01,Rohini,Value 20-pack,472,472,451.300000,Decision Tree
+2026-09-01,Rohini,XL 12-pack,682,925,630.526316,Decision Tree
+2026-10-01,Dwarka,Overnight 10-pack,470,673,489.878788,Decision Tree
+2026-10-01,Dwarka,Regular 8-pack,736,775,754.181818,Decision Tree
+2026-10-01,Dwarka,Value 20-pack,383,451,393.236364,Decision Tree
+2026-10-01,Dwarka,XL 12-pack,561,561,531.962963,Decision Tree
+2026-10-01,Faridabad,Overnight 10-pack,374,522,393.236364,Decision Tree
+2026-10-01,Faridabad,Regular 8-pack,632,713,557.653846,Decision Tree
+2026-10-01,Faridabad,Value 20-pack,396,480,440.225806,Decision Tree
+2026-10-01,Faridabad,XL 12-pack,417,749,531.962963,Decision Tree
+2026-10-01,Ghaziabad,Overnight 10-pack,367,390,377.214286,Decision Tree
+2026-10-01,Ghaziabad,Regular 8-pack,573,817,557.653846,Decision Tree
+2026-10-01,Ghaziabad,Value 20-pack,357,432,393.236364,Decision Tree
+2026-10-01,Ghaziabad,XL 12-pack,506,532,489.878788,Decision Tree
+2026-10-01,Gurugram,Overnight 10-pack,511,511,481.981982,Decision Tree
+2026-10-01,Gurugram,Regular 8-pack,762,762,754.181818,Decision Tree
+2026-10-01,Gurugram,Value 20-pack,482,633,481.981982,Decision Tree
+2026-10-01,Gurugram,XL 12-pack,537,537,521.052632,Decision Tree
+2026-10-01,Noida,Overnight 10-pack,494,663,539.680000,Decision Tree
+2026-10-01,Noida,Regular 8-pack,869,1019,865.260870,Decision Tree
+2026-10-01,Noida,Value 20-pack,405,537,432.923077,Decision Tree
+2026-10-01,Noida,XL 12-pack,546,546,521.052632,Decision Tree
+2026-10-01,Rohini,Overnight 10-pack,530,530,530.000000,Decision Tree
+2026-10-01,Rohini,Regular 8-pack,717,766,714.700000,Decision Tree
+2026-10-01,Rohini,Value 20-pack,431,669,432.923077,Decision Tree
+2026-10-01,Rohini,XL 12-pack,613,742,624.000000,Decision Tree
+2026-11-01,Dwarka,Overnight 10-pack,436,467,451.300000,Decision Tree
+2026-11-01,Dwarka,Regular 8-pack,686,898,729.142857,Decision Tree
+2026-11-01,Dwarka,Value 20-pack,437,489,393.236364,Decision Tree
+2026-11-01,Dwarka,XL 12-pack,534,745,539.680000,Decision Tree
+2026-11-01,Faridabad,Overnight 10-pack,403,514,440.333333,Decision Tree
+2026-11-01,Faridabad,Regular 8-pack,571,801,630.526316,Decision Tree
+2026-11-01,Faridabad,Value 20-pack,328,328,328.000000,Decision Tree
+2026-11-01,Faridabad,XL 12-pack,439,622,489.878788,Decision Tree
+2026-11-01,Ghaziabad,Overnight 10-pack,382,564,393.236364,Decision Tree
+2026-11-01,Ghaziabad,Regular 8-pack,626,859,630.526316,Decision Tree
+2026-11-01,Ghaziabad,Value 20-pack,306,350,336.018519,Decision Tree
+2026-11-01,Ghaziabad,XL 12-pack,547,772,481.981982,Decision Tree
+2026-11-01,Gurugram,Overnight 10-pack,489,489,489.000000,Decision Tree
+2026-11-01,Gurugram,Regular 8-pack,815,867,865.260870,Decision Tree
+2026-11-01,Gurugram,Value 20-pack,410,410,384.000000,Decision Tree
+2026-11-01,Gurugram,XL 12-pack,614,910,630.526316,Decision Tree
+2026-11-01,Noida,Overnight 10-pack,563,632,539.680000,Decision Tree
+2026-11-01,Noida,Regular 8-pack,672,748,748.000000,Decision Tree
+2026-11-01,Noida,Value 20-pack,425,620,481.981982,Decision Tree
+2026-11-01,Noida,XL 12-pack,752,845,630.526316,Decision Tree
+2026-11-01,Rohini,Overnight 10-pack,466,466,451.300000,Decision Tree
+2026-11-01,Rohini,Regular 8-pack,690,898,729.142857,Decision Tree
+2026-11-01,Rohini,Value 20-pack,427,528,481.981982,Decision Tree
+2026-11-01,Rohini,XL 12-pack,565,803,630.526316,Decision Tree
+2026-12-01,Dwarka,Overnight 10-pack,497,519,481.981982,Decision Tree
+2026-12-01,Dwarka,Regular 8-pack,634,634,628.657895,Decision Tree
+2026-12-01,Dwarka,Value 20-pack,312,393,373.857143,Decision Tree
+2026-12-01,Dwarka,XL 12-pack,553,845,531.962963,Decision Tree
+2026-12-01,Faridabad,Overnight 10-pack,396,540,413.166667,Decision Tree
+2026-12-01,Faridabad,Regular 8-pack,604,658,532.272727,Decision Tree
+2026-12-01,Faridabad,Value 20-pack,313,313,313.000000,Decision Tree
+2026-12-01,Faridabad,XL 12-pack,433,557,432.923077,Decision Tree
+2026-12-01,Ghaziabad,Overnight 10-pack,392,623,336.018519,Decision Tree
+2026-12-01,Ghaziabad,Regular 8-pack,704,965,630.526316,Decision Tree
+2026-12-01,Ghaziabad,Value 20-pack,286,570,336.018519,Decision Tree
+2026-12-01,Ghaziabad,XL 12-pack,552,776,539.680000,Decision Tree
+2026-12-01,Gurugram,Overnight 10-pack,493,493,493.000000,Decision Tree
+2026-12-01,Gurugram,Regular 8-pack,743,802,802.000000,Decision Tree
+2026-12-01,Gurugram,Value 20-pack,462,554,481.981982,Decision Tree
+2026-12-01,Gurugram,XL 12-pack,689,763,630.526316,Decision Tree
+2026-12-01,Noida,Overnight 10-pack,507,638,501.138889,Decision Tree
+2026-12-01,Noida,Regular 8-pack,743,836,797.218750,Decision Tree
+2026-12-01,Noida,Value 20-pack,379,379,373.857143,Decision Tree
+2026-12-01,Noida,XL 12-pack,675,688,684.815789,Decision Tree
+2026-12-01,Rohini,Overnight 10-pack,504,504,481.981982,Decision Tree
+2026-12-01,Rohini,Regular 8-pack,797,817,684.815789,Decision Tree
+2026-12-01,Rohini,Value 20-pack,391,614,413.166667,Decision Tree
+2026-12-01,Rohini,XL 12-pack,623,915,630.526316,Decision Tree
+2026-07-01,Dwarka,Overnight 10-pack,475,475,471.621055,Random Forest
+2026-07-01,Dwarka,Regular 8-pack,853,1024,745.438823,Random Forest
+2026-07-01,Dwarka,Value 20-pack,338,468,429.376039,Random Forest
+2026-07-01,Dwarka,XL 12-pack,551,602,492.204982,Random Forest
+2026-07-01,Faridabad,Overnight 10-pack,327,411,382.586094,Random Forest
+2026-07-01,Faridabad,Regular 8-pack,648,648,648.000000,Random Forest
+2026-07-01,Faridabad,Value 20-pack,410,418,399.796027,Random Forest
+2026-07-01,Faridabad,XL 12-pack,500,732,540.492785,Random Forest
+2026-07-01,Ghaziabad,Overnight 10-pack,376,376,375.511992,Random Forest
+2026-07-01,Ghaziabad,Regular 8-pack,634,938,713.073612,Random Forest
+2026-07-01,Ghaziabad,Value 20-pack,381,514,374.855168,Random Forest
+2026-07-01,Ghaziabad,XL 12-pack,501,501,501.000000,Random Forest
+2026-07-01,Gurugram,Overnight 10-pack,545,690,515.226275,Random Forest
+2026-07-01,Gurugram,Regular 8-pack,877,930,848.985378,Random Forest
+2026-07-01,Gurugram,Value 20-pack,457,502,472.076532,Random Forest
+2026-07-01,Gurugram,XL 12-pack,661,661,661.000000,Random Forest
+2026-07-01,Noida,Overnight 10-pack,507,605,529.209147,Random Forest
+2026-07-01,Noida,Regular 8-pack,954,962,873.123153,Random Forest
+2026-07-01,Noida,Value 20-pack,450,535,490.538236,Random Forest
+2026-07-01,Noida,XL 12-pack,708,760,665.183746,Random Forest
+2026-07-01,Rohini,Overnight 10-pack,528,622,531.667197,Random Forest
+2026-07-01,Rohini,Regular 8-pack,773,1003,727.853402,Random Forest
+2026-07-01,Rohini,Value 20-pack,439,574,455.601071,Random Forest
+2026-07-01,Rohini,XL 12-pack,721,856,733.425526,Random Forest
+2026-08-01,Dwarka,Overnight 10-pack,451,572,503.879709,Random Forest
+2026-08-01,Dwarka,Regular 8-pack,813,843,748.397340,Random Forest
+2026-08-01,Dwarka,Value 20-pack,368,522,416.769499,Random Forest
+2026-08-01,Dwarka,XL 12-pack,534,534,520.802298,Random Forest
+2026-08-01,Faridabad,Overnight 10-pack,382,382,359.179483,Random Forest
+2026-08-01,Faridabad,Regular 8-pack,638,785,675.663785,Random Forest
+2026-08-01,Faridabad,Value 20-pack,377,457,403.754832,Random Forest
+2026-08-01,Faridabad,XL 12-pack,442,612,479.038321,Random Forest
+2026-08-01,Ghaziabad,Overnight 10-pack,392,458,396.006467,Random Forest
+2026-08-01,Ghaziabad,Regular 8-pack,724,724,703.614047,Random Forest
+2026-08-01,Ghaziabad,Value 20-pack,350,350,350.000000,Random Forest
+2026-08-01,Ghaziabad,XL 12-pack,512,714,531.871329,Random Forest
+2026-08-01,Gurugram,Overnight 10-pack,579,700,539.733987,Random Forest
+2026-08-01,Gurugram,Regular 8-pack,935,951,870.382801,Random Forest
+2026-08-01,Gurugram,Value 20-pack,486,629,482.765960,Random Forest
+2026-08-01,Gurugram,XL 12-pack,784,859,749.651739,Random Forest
+2026-08-01,Noida,Overnight 10-pack,473,474,467.774404,Random Forest
+2026-08-01,Noida,Regular 8-pack,719,719,706.051002,Random Forest
+2026-08-01,Noida,Value 20-pack,482,602,494.500920,Random Forest
+2026-08-01,Noida,XL 12-pack,674,766,638.580092,Random Forest
+2026-08-01,Rohini,Overnight 10-pack,527,527,522.879362,Random Forest
+2026-08-01,Rohini,Regular 8-pack,730,997,759.141224,Random Forest
+2026-08-01,Rohini,Value 20-pack,442,442,433.451694,Random Forest
+2026-08-01,Rohini,XL 12-pack,575,575,575.000000,Random Forest
+2026-09-01,Dwarka,Overnight 10-pack,442,643,480.373610,Random Forest
+2026-09-01,Dwarka,Regular 8-pack,746,984,788.358947,Random Forest
+2026-09-01,Dwarka,Value 20-pack,344,517,358.073842,Random Forest
+2026-09-01,Dwarka,XL 12-pack,558,558,522.463729,Random Forest
+2026-09-01,Faridabad,Overnight 10-pack,331,477,363.348051,Random Forest
+2026-09-01,Faridabad,Regular 8-pack,658,861,650.906295,Random Forest
+2026-09-01,Faridabad,Value 20-pack,420,462,412.103692,Random Forest
+2026-09-01,Faridabad,XL 12-pack,511,539,499.748827,Random Forest
+2026-09-01,Ghaziabad,Overnight 10-pack,377,488,380.839951,Random Forest
+2026-09-01,Ghaziabad,Regular 8-pack,636,636,636.000000,Random Forest
+2026-09-01,Ghaziabad,Value 20-pack,331,529,354.317334,Random Forest
+2026-09-01,Ghaziabad,XL 12-pack,428,428,428.000000,Random Forest
+2026-09-01,Gurugram,Overnight 10-pack,507,507,507.000000,Random Forest
+2026-09-01,Gurugram,Regular 8-pack,911,970,855.570318,Random Forest
+2026-09-01,Gurugram,Value 20-pack,481,481,477.058214,Random Forest
+2026-09-01,Gurugram,XL 12-pack,572,572,572.000000,Random Forest
+2026-09-01,Noida,Overnight 10-pack,487,699,541.164803,Random Forest
+2026-09-01,Noida,Regular 8-pack,823,823,813.398483,Random Forest
+2026-09-01,Noida,Value 20-pack,465,601,501.055478,Random Forest
+2026-09-01,Noida,XL 12-pack,681,731,680.766623,Random Forest
+2026-09-01,Rohini,Overnight 10-pack,498,498,498.000000,Random Forest
+2026-09-01,Rohini,Regular 8-pack,762,967,768.398361,Random Forest
+2026-09-01,Rohini,Value 20-pack,472,472,460.592042,Random Forest
+2026-09-01,Rohini,XL 12-pack,682,925,636.885054,Random Forest
+2026-10-01,Dwarka,Overnight 10-pack,470,673,505.958809,Random Forest
+2026-10-01,Dwarka,Regular 8-pack,736,775,761.014471,Random Forest
+2026-10-01,Dwarka,Value 20-pack,383,451,366.472445,Random Forest
+2026-10-01,Dwarka,XL 12-pack,561,561,532.920763,Random Forest
+2026-10-01,Faridabad,Overnight 10-pack,374,522,380.903241,Random Forest
+2026-10-01,Faridabad,Regular 8-pack,632,713,617.302058,Random Forest
+2026-10-01,Faridabad,Value 20-pack,396,480,411.674843,Random Forest
+2026-10-01,Faridabad,XL 12-pack,417,749,480.436869,Random Forest
+2026-10-01,Ghaziabad,Overnight 10-pack,367,390,359.241149,Random Forest
+2026-10-01,Ghaziabad,Regular 8-pack,573,817,608.469690,Random Forest
+2026-10-01,Ghaziabad,Value 20-pack,357,432,366.001591,Random Forest
+2026-10-01,Ghaziabad,XL 12-pack,506,532,449.054732,Random Forest
+2026-10-01,Gurugram,Overnight 10-pack,511,511,490.538182,Random Forest
+2026-10-01,Gurugram,Regular 8-pack,762,762,748.079495,Random Forest
+2026-10-01,Gurugram,Value 20-pack,482,633,485.509259,Random Forest
+2026-10-01,Gurugram,XL 12-pack,537,537,537.000000,Random Forest
+2026-10-01,Noida,Overnight 10-pack,494,663,494.933985,Random Forest
+2026-10-01,Noida,Regular 8-pack,869,1019,870.943046,Random Forest
+2026-10-01,Noida,Value 20-pack,405,537,447.284630,Random Forest
+2026-10-01,Noida,XL 12-pack,546,546,546.000000,Random Forest
+2026-10-01,Rohini,Overnight 10-pack,530,530,519.683654,Random Forest
+2026-10-01,Rohini,Regular 8-pack,717,766,740.344054,Random Forest
+2026-10-01,Rohini,Value 20-pack,431,669,445.679229,Random Forest
+2026-10-01,Rohini,XL 12-pack,613,742,599.737905,Random Forest
+2026-11-01,Dwarka,Overnight 10-pack,436,467,445.465205,Random Forest
+2026-11-01,Dwarka,Regular 8-pack,686,898,739.911244,Random Forest
+2026-11-01,Dwarka,Value 20-pack,437,489,401.082403,Random Forest
+2026-11-01,Dwarka,XL 12-pack,534,745,535.803038,Random Forest
+2026-11-01,Faridabad,Overnight 10-pack,403,514,416.936420,Random Forest
+2026-11-01,Faridabad,Regular 8-pack,571,801,623.242637,Random Forest
+2026-11-01,Faridabad,Value 20-pack,328,328,328.000000,Random Forest
+2026-11-01,Faridabad,XL 12-pack,439,622,422.055186,Random Forest
+2026-11-01,Ghaziabad,Overnight 10-pack,382,564,382.606997,Random Forest
+2026-11-01,Ghaziabad,Regular 8-pack,626,859,634.214576,Random Forest
+2026-11-01,Ghaziabad,Value 20-pack,306,350,336.358143,Random Forest
+2026-11-01,Ghaziabad,XL 12-pack,547,772,502.736834,Random Forest
+2026-11-01,Gurugram,Overnight 10-pack,489,489,489.000000,Random Forest
+2026-11-01,Gurugram,Regular 8-pack,815,867,811.387686,Random Forest
+2026-11-01,Gurugram,Value 20-pack,410,410,406.133378,Random Forest
+2026-11-01,Gurugram,XL 12-pack,614,910,602.074772,Random Forest
+2026-11-01,Noida,Overnight 10-pack,563,632,533.603197,Random Forest
+2026-11-01,Noida,Regular 8-pack,672,748,734.844002,Random Forest
+2026-11-01,Noida,Value 20-pack,425,620,442.171417,Random Forest
+2026-11-01,Noida,XL 12-pack,752,845,637.570576,Random Forest
+2026-11-01,Rohini,Overnight 10-pack,466,466,465.849954,Random Forest
+2026-11-01,Rohini,Regular 8-pack,690,898,702.356984,Random Forest
+2026-11-01,Rohini,Value 20-pack,427,528,460.926976,Random Forest
+2026-11-01,Rohini,XL 12-pack,565,803,624.687637,Random Forest
+2026-12-01,Dwarka,Overnight 10-pack,497,519,490.430973,Random Forest
+2026-12-01,Dwarka,Regular 8-pack,634,634,634.000000,Random Forest
+2026-12-01,Dwarka,Value 20-pack,312,393,367.514721,Random Forest
+2026-12-01,Dwarka,XL 12-pack,553,845,529.283969,Random Forest
+2026-12-01,Faridabad,Overnight 10-pack,396,540,393.355265,Random Forest
+2026-12-01,Faridabad,Regular 8-pack,604,658,581.537755,Random Forest
+2026-12-01,Faridabad,Value 20-pack,313,313,313.000000,Random Forest
+2026-12-01,Faridabad,XL 12-pack,433,557,418.559398,Random Forest
+2026-12-01,Ghaziabad,Overnight 10-pack,392,623,370.478995,Random Forest
+2026-12-01,Ghaziabad,Regular 8-pack,704,965,648.832404,Random Forest
+2026-12-01,Ghaziabad,Value 20-pack,286,570,327.813893,Random Forest
+2026-12-01,Ghaziabad,XL 12-pack,552,776,561.483651,Random Forest
+2026-12-01,Gurugram,Overnight 10-pack,493,493,486.775093,Random Forest
+2026-12-01,Gurugram,Regular 8-pack,743,802,802.000000,Random Forest
+2026-12-01,Gurugram,Value 20-pack,462,554,449.317622,Random Forest
+2026-12-01,Gurugram,XL 12-pack,689,763,619.615305,Random Forest
+2026-12-01,Noida,Overnight 10-pack,507,638,531.709494,Random Forest
+2026-12-01,Noida,Regular 8-pack,743,836,806.766103,Random Forest
+2026-12-01,Noida,Value 20-pack,379,379,378.722564,Random Forest
+2026-12-01,Noida,XL 12-pack,675,688,652.887451,Random Forest
+2026-12-01,Rohini,Overnight 10-pack,504,504,485.035753,Random Forest
+2026-12-01,Rohini,Regular 8-pack,797,817,739.973991,Random Forest
+2026-12-01,Rohini,Value 20-pack,391,614,405.986218,Random Forest
+2026-12-01,Rohini,XL 12-pack,623,915,617.737124,Random Forest
+2026-07-01,Dwarka,Overnight 10-pack,475,475,459.541809,CatBoost
+2026-07-01,Dwarka,Regular 8-pack,853,1024,782.098990,CatBoost
+2026-07-01,Dwarka,Value 20-pack,338,468,395.691806,CatBoost
+2026-07-01,Dwarka,XL 12-pack,551,602,475.399723,CatBoost
+2026-07-01,Faridabad,Overnight 10-pack,327,411,366.715973,CatBoost
+2026-07-01,Faridabad,Regular 8-pack,648,648,648.000000,CatBoost
+2026-07-01,Faridabad,Value 20-pack,410,418,388.048456,CatBoost
+2026-07-01,Faridabad,XL 12-pack,500,732,541.118786,CatBoost
+2026-07-01,Ghaziabad,Overnight 10-pack,376,376,375.186066,CatBoost
+2026-07-01,Ghaziabad,Regular 8-pack,634,938,689.219497,CatBoost
+2026-07-01,Ghaziabad,Value 20-pack,381,514,366.000759,CatBoost
+2026-07-01,Ghaziabad,XL 12-pack,501,501,491.959208,CatBoost
+2026-07-01,Gurugram,Overnight 10-pack,545,690,499.629719,CatBoost
+2026-07-01,Gurugram,Regular 8-pack,877,930,818.970031,CatBoost
+2026-07-01,Gurugram,Value 20-pack,457,502,463.291992,CatBoost
+2026-07-01,Gurugram,XL 12-pack,661,661,661.000000,CatBoost
+2026-07-01,Noida,Overnight 10-pack,507,605,534.108263,CatBoost
+2026-07-01,Noida,Regular 8-pack,954,962,888.511706,CatBoost
+2026-07-01,Noida,Value 20-pack,450,535,468.811592,CatBoost
+2026-07-01,Noida,XL 12-pack,708,760,662.737954,CatBoost
+2026-07-01,Rohini,Overnight 10-pack,528,622,528.221878,CatBoost
+2026-07-01,Rohini,Regular 8-pack,773,1003,764.713118,CatBoost
+2026-07-01,Rohini,Value 20-pack,439,574,439.722516,CatBoost
+2026-07-01,Rohini,XL 12-pack,721,856,677.971297,CatBoost
+2026-08-01,Dwarka,Overnight 10-pack,451,572,482.944012,CatBoost
+2026-08-01,Dwarka,Regular 8-pack,813,843,732.899691,CatBoost
+2026-08-01,Dwarka,Value 20-pack,368,522,414.959072,CatBoost
+2026-08-01,Dwarka,XL 12-pack,534,534,522.399197,CatBoost
+2026-08-01,Faridabad,Overnight 10-pack,382,382,357.348475,CatBoost
+2026-08-01,Faridabad,Regular 8-pack,638,785,671.860705,CatBoost
+2026-08-01,Faridabad,Value 20-pack,377,457,402.155435,CatBoost
+2026-08-01,Faridabad,XL 12-pack,442,612,460.490204,CatBoost
+2026-08-01,Ghaziabad,Overnight 10-pack,392,458,388.679970,CatBoost
+2026-08-01,Ghaziabad,Regular 8-pack,724,724,724.000000,CatBoost
+2026-08-01,Ghaziabad,Value 20-pack,350,350,321.626636,CatBoost
+2026-08-01,Ghaziabad,XL 12-pack,512,714,519.906937,CatBoost
+2026-08-01,Gurugram,Overnight 10-pack,579,700,562.599286,CatBoost
+2026-08-01,Gurugram,Regular 8-pack,935,951,876.266360,CatBoost
+2026-08-01,Gurugram,Value 20-pack,486,629,486.029645,CatBoost
+2026-08-01,Gurugram,XL 12-pack,784,859,770.081364,CatBoost
+2026-08-01,Noida,Overnight 10-pack,473,474,463.676141,CatBoost
+2026-08-01,Noida,Regular 8-pack,719,719,719.000000,CatBoost
+2026-08-01,Noida,Value 20-pack,482,602,510.192175,CatBoost
+2026-08-01,Noida,XL 12-pack,674,766,651.378314,CatBoost
+2026-08-01,Rohini,Overnight 10-pack,527,527,525.998080,CatBoost
+2026-08-01,Rohini,Regular 8-pack,730,997,739.456334,CatBoost
+2026-08-01,Rohini,Value 20-pack,442,442,442.000000,CatBoost
+2026-08-01,Rohini,XL 12-pack,575,575,575.000000,CatBoost
+2026-09-01,Dwarka,Overnight 10-pack,442,643,478.159789,CatBoost
+2026-09-01,Dwarka,Regular 8-pack,746,984,746.377621,CatBoost
+2026-09-01,Dwarka,Value 20-pack,344,517,344.184699,CatBoost
+2026-09-01,Dwarka,XL 12-pack,558,558,501.339304,CatBoost
+2026-09-01,Faridabad,Overnight 10-pack,331,477,333.146204,CatBoost
+2026-09-01,Faridabad,Regular 8-pack,658,861,650.181502,CatBoost
+2026-09-01,Faridabad,Value 20-pack,420,462,401.062756,CatBoost
+2026-09-01,Faridabad,XL 12-pack,511,539,503.164675,CatBoost
+2026-09-01,Ghaziabad,Overnight 10-pack,377,488,371.021209,CatBoost
+2026-09-01,Ghaziabad,Regular 8-pack,636,636,636.000000,CatBoost
+2026-09-01,Ghaziabad,Value 20-pack,331,529,329.006656,CatBoost
+2026-09-01,Ghaziabad,XL 12-pack,428,428,428.000000,CatBoost
+2026-09-01,Gurugram,Overnight 10-pack,507,507,505.894382,CatBoost
+2026-09-01,Gurugram,Regular 8-pack,911,970,836.484032,CatBoost
+2026-09-01,Gurugram,Value 20-pack,481,481,469.379130,CatBoost
+2026-09-01,Gurugram,XL 12-pack,572,572,572.000000,CatBoost
+2026-09-01,Noida,Overnight 10-pack,487,699,543.274197,CatBoost
+2026-09-01,Noida,Regular 8-pack,823,823,792.570295,CatBoost
+2026-09-01,Noida,Value 20-pack,465,601,484.606697,CatBoost
+2026-09-01,Noida,XL 12-pack,681,731,685.851642,CatBoost
+2026-09-01,Rohini,Overnight 10-pack,498,498,498.000000,CatBoost
+2026-09-01,Rohini,Regular 8-pack,762,967,768.227996,CatBoost
+2026-09-01,Rohini,Value 20-pack,472,472,452.241796,CatBoost
+2026-09-01,Rohini,XL 12-pack,682,925,645.364514,CatBoost
+2026-10-01,Dwarka,Overnight 10-pack,470,673,479.743678,CatBoost
+2026-10-01,Dwarka,Regular 8-pack,736,775,708.412933,CatBoost
+2026-10-01,Dwarka,Value 20-pack,383,451,365.143625,CatBoost
+2026-10-01,Dwarka,XL 12-pack,561,561,518.081319,CatBoost
+2026-10-01,Faridabad,Overnight 10-pack,374,522,376.841595,CatBoost
+2026-10-01,Faridabad,Regular 8-pack,632,713,601.309194,CatBoost
+2026-10-01,Faridabad,Value 20-pack,396,480,380.231249,CatBoost
+2026-10-01,Faridabad,XL 12-pack,417,749,437.315467,CatBoost
+2026-10-01,Ghaziabad,Overnight 10-pack,367,390,351.683233,CatBoost
+2026-10-01,Ghaziabad,Regular 8-pack,573,817,621.346767,CatBoost
+2026-10-01,Ghaziabad,Value 20-pack,357,432,353.102733,CatBoost
+2026-10-01,Ghaziabad,XL 12-pack,506,532,451.561840,CatBoost
+2026-10-01,Gurugram,Overnight 10-pack,511,511,482.771445,CatBoost
+2026-10-01,Gurugram,Regular 8-pack,762,762,729.219867,CatBoost
+2026-10-01,Gurugram,Value 20-pack,482,633,480.075619,CatBoost
+2026-10-01,Gurugram,XL 12-pack,537,537,537.000000,CatBoost
+2026-10-01,Noida,Overnight 10-pack,494,663,486.089747,CatBoost
+2026-10-01,Noida,Regular 8-pack,869,1019,810.934206,CatBoost
+2026-10-01,Noida,Value 20-pack,405,537,436.346754,CatBoost
+2026-10-01,Noida,XL 12-pack,546,546,546.000000,CatBoost
+2026-10-01,Rohini,Overnight 10-pack,530,530,514.409194,CatBoost
+2026-10-01,Rohini,Regular 8-pack,717,766,681.085632,CatBoost
+2026-10-01,Rohini,Value 20-pack,431,669,429.922911,CatBoost
+2026-10-01,Rohini,XL 12-pack,613,742,570.305879,CatBoost
+2026-11-01,Dwarka,Overnight 10-pack,436,467,410.034902,CatBoost
+2026-11-01,Dwarka,Regular 8-pack,686,898,706.773958,CatBoost
+2026-11-01,Dwarka,Value 20-pack,437,489,407.550320,CatBoost
+2026-11-01,Dwarka,XL 12-pack,534,745,520.981976,CatBoost
+2026-11-01,Faridabad,Overnight 10-pack,403,514,409.463149,CatBoost
+2026-11-01,Faridabad,Regular 8-pack,571,801,605.641652,CatBoost
+2026-11-01,Faridabad,Value 20-pack,328,328,319.266938,CatBoost
+2026-11-01,Faridabad,XL 12-pack,439,622,414.669921,CatBoost
+2026-11-01,Ghaziabad,Overnight 10-pack,382,564,429.829877,CatBoost
+2026-11-01,Ghaziabad,Regular 8-pack,626,859,627.094046,CatBoost
+2026-11-01,Ghaziabad,Value 20-pack,306,350,305.043392,CatBoost
+2026-11-01,Ghaziabad,XL 12-pack,547,772,511.464682,CatBoost
+2026-11-01,Gurugram,Overnight 10-pack,489,489,489.000000,CatBoost
+2026-11-01,Gurugram,Regular 8-pack,815,867,791.199428,CatBoost
+2026-11-01,Gurugram,Value 20-pack,410,410,406.150457,CatBoost
+2026-11-01,Gurugram,XL 12-pack,614,910,600.968434,CatBoost
+2026-11-01,Noida,Overnight 10-pack,563,632,541.195553,CatBoost
+2026-11-01,Noida,Regular 8-pack,672,748,719.472314,CatBoost
+2026-11-01,Noida,Value 20-pack,425,620,445.348166,CatBoost
+2026-11-01,Noida,XL 12-pack,752,845,674.267358,CatBoost
+2026-11-01,Rohini,Overnight 10-pack,466,466,466.000000,CatBoost
+2026-11-01,Rohini,Regular 8-pack,690,898,698.022666,CatBoost
+2026-11-01,Rohini,Value 20-pack,427,528,458.902879,CatBoost
+2026-11-01,Rohini,XL 12-pack,565,803,604.448497,CatBoost
+2026-12-01,Dwarka,Overnight 10-pack,497,519,479.298337,CatBoost
+2026-12-01,Dwarka,Regular 8-pack,634,634,626.596784,CatBoost
+2026-12-01,Dwarka,Value 20-pack,312,393,327.177083,CatBoost
+2026-12-01,Dwarka,XL 12-pack,553,845,550.035121,CatBoost
+2026-12-01,Faridabad,Overnight 10-pack,396,540,405.410179,CatBoost
+2026-12-01,Faridabad,Regular 8-pack,604,658,590.436674,CatBoost
+2026-12-01,Faridabad,Value 20-pack,313,313,313.000000,CatBoost
+2026-12-01,Faridabad,XL 12-pack,433,557,420.729866,CatBoost
+2026-12-01,Ghaziabad,Overnight 10-pack,392,623,382.945565,CatBoost
+2026-12-01,Ghaziabad,Regular 8-pack,704,965,653.116933,CatBoost
+2026-12-01,Ghaziabad,Value 20-pack,286,570,321.864768,CatBoost
+2026-12-01,Ghaziabad,XL 12-pack,552,776,579.237349,CatBoost
+2026-12-01,Gurugram,Overnight 10-pack,493,493,491.031151,CatBoost
+2026-12-01,Gurugram,Regular 8-pack,743,802,755.205639,CatBoost
+2026-12-01,Gurugram,Value 20-pack,462,554,456.039758,CatBoost
+2026-12-01,Gurugram,XL 12-pack,689,763,621.990258,CatBoost
+2026-12-01,Noida,Overnight 10-pack,507,638,535.470547,CatBoost
+2026-12-01,Noida,Regular 8-pack,743,836,777.375715,CatBoost
+2026-12-01,Noida,Value 20-pack,379,379,379.000000,CatBoost
+2026-12-01,Noida,XL 12-pack,675,688,618.095087,CatBoost
+2026-12-01,Rohini,Overnight 10-pack,504,504,483.497175,CatBoost
+2026-12-01,Rohini,Regular 8-pack,797,817,727.286475,CatBoost
+2026-12-01,Rohini,Value 20-pack,391,614,421.118073,CatBoost
+2026-12-01,Rohini,XL 12-pack,623,915,626.314425,CatBoost

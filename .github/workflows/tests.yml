@@ -16,3 +16,4 @@ jobs:
       - run: python marketing.py --input examples/experiment_template.csv --replicates 100 --output /tmp/business-check
       - run: python forecast_tree.py --n-per-channel 1000 --replicates 100 --output /tmp/forecast-check
       - run: python forecast_tree.py --input examples/experiment_template.csv --replicates 100 --output /tmp/forecast-business-check
+      - run: python market_demand.py --months 40 --output /tmp/market-monthly-check

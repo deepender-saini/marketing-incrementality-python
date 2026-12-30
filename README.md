@@ -4,6 +4,12 @@
 
 This independent AI-assisted portfolio case studies a randomized advertising holdout experiment using **60,000 explicitly synthetic customers** across Search, Social and Display. It is an educational simulation, not real campaign performance, financial advice, or an ad-buying recommendation.
 
+## Why this problem matters
+
+Marketing teams must measure whether ad spend produces incremental return and where to allocate the next budget. In HubSpot's 2026 survey of 1,505 marketers, 33% identified measuring ROI as a major challenge ([source](https://blog.hubspot.com/marketing/anticipated-marketing-challenges)). The 2026 MMA India / WPP Media / Amazon Ads research (n=126) reports demand for unified cross-channel attribution (69%) and incrementality measurement (48%) ([Full Funnel Advertising Playbook](https://m.media-amazon.com/images/G/31/IN/AdsMarketing/Full_Funnel_Playbook_2026/MMA_x_WPP_Media_x_Amazon_Ads-Full_Funnel_Advertising_Playbook-Vf-10thOct26._CB1795690995_.pdf#page=15)).
+
+This project's main problem is measuring ad ROI and informing a controlled next-budget test. It uses mutually exclusive advertising-channel eligibility groups and a randomized holdout; it **does not** solve multi-touch or unified cross-channel journey attribution. Monthly product and area demand models support the budget decision by showing which SKU, price and market scenario might sell more units. All illustrated outcomes are synthetic and need new business experiments and local-data validation before any deployment or claims of impact.
+
 ## Hypothetical company brief: questions and decisions
 
 Imagine an e-commerce business deciding whether its advertising creates incremental value. This is a simulated case, not a real client engagement.
@@ -109,6 +115,68 @@ python forecast_tree.py --input private_data/campaign_holdout.csv --output busin
 
 No ads are purchased, no individual customer output is written and the source CSV stays local. The sparse-class guard reports when a valid held-out model cannot be trained. Outputs: budget scenario table, model metrics, aggregated feature importance, illustrative channel-segment probabilities, summary dashboard, tree chart and an automatically generated decision report. The extension includes seven new tests; all 17 repository unit tests passed locally, as did full synthetic and local business-input smoke tests.
 
+## Monthly market-demand forecasting — which product may sell most in which area?
+
+A third, separate question complements the advertising holdout and budget scenario modules: **what is the forecast monthly unit volume for a product in an area under known planned price, stock, promotion, competitor price and advertising settings?** The model ranks next-month candidate plans by predicted units first. Modeled contribution after ads is a secondary business diagnostic, not the primary ranking metric.
+
+![Monthly demand forecasting and next-month product planning](outputs/market_monthly_dashboard.png)
+
+### Synthetic monthly panel
+
+The sample is explicitly synthetic, not sales from a real business or market share. It contains **1,728 monthly rows**: six areas (Rohini, Noida, Dwarka, Faridabad, Gurugram and Ghaziabad) × four generic sanitary-pad variants (Regular 8-pack, XL 12-pack, Overnight 10-pack and Value 20-pack) × 72 months from January 2021 to December 2026. Monthly sales are simulated with different area/SKU baselines, calendar seasonality, changing prices, promotions, competitor prices, advertising, and uncertainty; simulated demand is capped by planned sellable stock. These are educational assumptions, not empirical relationships or actual market prices.
+
+Each record has first-of-month `month`, `region`, `product`, `list_price_inr`, `discount_pct` (fraction, e.g. 0.10), `competitor_price_inr`, `ad_spend_inr` (monthly planned spend), `planned_stock_units` (monthly planned sellable stock), `unit_cost_inr` (planned unit variable cost), and the observed monthly target `units_sold`. Planned values must have been known before the target month; do not enter subsequently realized stock, actual ad expenditure unavailable at the forecast date, or information about future sales. Initiated but unfilled orders and stockout-censored latent demand are not the target.
+
+The module computes effective selling price after discount, relative price against the competitor, calendar trend and annual seasonality, sales lags of 1/2/3/12 months and trailing three-month mean. All sales lags are shifted by at least one complete month within area/product. No future sales enter the feature set.
+
+### Model comparison
+
+Remove the first 12 months from feature evaluation to populate the seasonal lag. Train using Jan 2022–Dec 2025 (48 months, 1,152 rows); validation is Jan–Jun 2026 (6 months, 144 rows); and final test is Jul–Dec 2026 (6 months, 144 rows). All models use the same chronological slices and a nonnegative forecast capped at planned units. The models are trained on the training slice to select by **validation MAE only**, then refit using training + validation and measured just once on the held-out test. Within the held-out period, one-month-ahead predictions may use *observed prior* months' actual sales; this is not a validated multi-month recursive forecast.
+
+| Model | Validation MAE (units) | Test MAE (units) ↓ | Test RMSE ↓ | Test WAPE ↓ | Top-selling product hit rate ↑ |
+|---|---:|---:|---:|---:|---:|
+| Seasonal naive (same month previous year) | 45.22 | 43.28 | 60.42 | 7.98% | 97.22% |
+| Trailing 3-month mean | 41.65 | 29.90 | 43.60 | 5.52% | 94.44% |
+| Linear Regression (validation-selected) | 20.22 | 23.06 | 30.41 | 4.25% | 97.22% |
+| Decision Tree | 37.51 | 32.55 | 46.18 | 6.00% | 94.44% |
+| Random Forest | 27.74 | 24.38 | 33.95 | 4.50% | 94.44% |
+| CatBoost | 22.39 | 22.26 | 30.49 | 4.11% | 97.22% |
+
+Linear Regression estimates a weighted linear relationship from input features; Decision Tree uses sequential splits; Random Forest averages 200 constrained trees; CatBoost (300 iterations, depth 5) boosts a sequence of trees using native categorical features. For the first three ML models, one-hot encoding fits on training rows only. CatBoost is actually trained and measured; no substituted algorithm. MAE is the typical absolute forecast error in units, RMSE penalizes large errors, and WAPE divides summed absolute error by summed actual units. The top-product hit rate measures whether the forecast picked an actually highest-volume SKU in each area/month. High hit rates here reflect intentionally distinct synthetic SKU baselines and are not real-world success rates.
+
+CatBoost has a slightly lower holdout MAE, but we keep Linear Regression for the scenario planning because it won on validation *before* test results were seen. This prevents selection bias. Model results are synthetic; no algorithm is claimed universally superior.
+
+### Next-month area/product planning
+
+After evaluation is recorded, refit the validation-selected model on all available history. Create candidate plans for January 2027 in the synthetic example: choose 25th/50th/75th percentile observed list prices, 10th/50th/90th percentile observed discounts and ad budget, hold the last known competitor price, planned stock and unit cost. A candidate can be supplied manually instead. Individual values outside each area/SKU's historical ranges are flagged and excluded from the rankings. This is only a univariate support screen: a joint combination may still be untested. The default grid has up to 27 alternatives per area/SKU.
+
+The first business decision is unit volume, not revenue or contribution. Select the top modeled monthly units per area/SKU. For tied unit predictions, choose the greater modeled contribution. Then optionally examine the separate contribution ranking. For example:
+
+| Area / product | Forecast monthly units | Modeled contribution after ads (secondary) |
+|---|---:|---:|
+| Rohini / Regular 8-pack | 817 | ₹2,707 |
+| Ghaziabad / Regular 8-pack | 808 | ₹2,508 |
+| Gurugram / Regular 8-pack | 800 | −₹405 |
+| Noida / Regular 8-pack | 798 | −₹610 |
+| Gurugram / XL 12-pack | 723 | ₹9,483 |
+| Rohini / XL 12-pack | 709 | ₹14,803 |
+
+Rohini Regular 8-pack reaches its illustrative stock cap of 817. Some high-unit plans have negative modeled contribution. That is why the tool reports both volume and economics. **These are test hypotheses, not real units sold or a guaranteed future outcome.** Do not add mutually exclusive alternatives or mistake modeled associations for a causal effect of a discount/advertisement. Actual market response, competitor movements, cross-SKU cannibalization, capacity and financing need a realistic operational plan and controlled experiments. When a persistence baseline is chosen, it cannot model a price/ad response; the report calls this out.
+
+### Run the monthly module
+
+```bash
+python market_demand.py
+# Real local input — no raw input or customer history is uploaded or copied to outputs:
+python market_demand.py --input private_data/monthly_market.csv --output business_outputs/monthly
+# Optional candidate plan file (first-of-month next date and all fields except units_sold):
+python market_demand.py --input private_data/monthly_market.csv --scenarios private_data/monthly_candidates.csv --output business_outputs/monthly
+```
+
+Real mode requires a complete consecutive monthly panel (36+ months), one unique regional/SKU record per month, at least 12 training months after the lags and separate validation and holdout months. Reconcile missing months, stock constraints and known-at-forecast-time variables before running. The example output data is synthetic only. Private input mode writes aggregate model metrics and candidate plans locally; use a fresh output folder per business dataset, and do not publish raw business files.
+
+Eight additional unit tests cover monthly panel validity, prior-only lags, independent time slices, all models and selection, physical constraints, forecast and ranking arithmetic, candidate support and graphic rendering. All 25 repository tests passed in the verification environment (Python 3.12, CatBoost 1.2.10).
+
 ## Python technical walkthrough
 
 1. **Generate a synthetic randomized experiment:** NumPy's seeded random generator creates separate Search, Social, Display eligibility strata, each with new and returning customer segments. Within each segment, half the eligible customers are randomly assigned ads and half held out. Conversion probabilities, order value and ad cost assumptions are explicit in `marketing.py`.
@@ -143,6 +211,10 @@ In the synthetic experiment, total revenue among ad-assigned customers is not th
 - `outputs/budget_forecast.csv`, `outputs/forecast_tree_report.md` — scenario and model decision report
 - `outputs/conversion_model_metrics.csv`, `outputs/conversion_model_importance.csv`, `outputs/conversion_segment_probabilities.csv` — held-out evaluation and aggregated model diagnostics
 - `outputs/forecast_tree_dashboard.png`, `outputs/conversion_decision_tree.png` — new forecast and model visuals
+- `market_demand.py` — monthly units-sold model comparison, validation selection and next-month scenario ranking
+- `test_market_demand.py` — eight monthly-data and model/scenario tests
+- `outputs/market_monthly_model_metrics.csv`, `outputs/market_monthly_report.md`, `outputs/market_monthly_scenario_plans.csv`, `outputs/market_monthly_top_area_product_plans.csv` — monthly forecast and scenario evidence
+- `outputs/market_monthly_dashboard.png`, `outputs/synthetic_market_monthly.csv` — visual and synthetic monthly panel
 - `requirements.txt` — dependencies
 - `outputs/incrementality_results.csv` — reproducible aggregate estimates and uncertainty
 - `outputs/randomization_balance.csv` — group counts
@@ -162,6 +234,7 @@ python -m venv .venv
 pip install -r requirements.txt
 python marketing.py
 python forecast_tree.py
+python market_demand.py
 python -m unittest -v
 ```
 
